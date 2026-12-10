@@ -12,19 +12,17 @@
 <body id="top">
 
   <!-- Sticky Minimalist Scholar-PI Header -->
-  <header class="site-nav">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">
-        <span class="brand-en">Jinlin Wu</span>
-        <span class="brand-zh">巫金林</span>
+    <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="#top">
+        <span class="name-en">Jinlin Wu</span>
+        <span class="name-zh">巫金林</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#about" data-en="About" data-zh="简介">About</a>
-        <a href="#research" class="hide-mobile" data-en="Research" data-zh="研究方向">Research</a>
-        <a href="#publications" data-en="Publications" data-zh="代表论文">Publications</a>
-        <a href="#interactive" data-en="Interactive Systems" data-zh="交互可视化">Interactive Systems</a>
-        <a href="#notes" class="hide-mobile" data-en="Notes &amp; CV" data-zh="札记与履历">Notes &amp; CV</a>
-        <button type="button" class="lang-btn" id="btn-lang-switch" aria-label="Switch language">中文</button>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#explorers" data-en="Research" data-zh="交互研究">Research</a>
+        <a href="#publications" data-en="Publications" data-zh="发表论文">Publications</a>
+        <a href="#notes" class="hide-sm" data-en="Notes &amp; CV" data-zh="履历与札记">Notes &amp; CV</a>
+        <button type="button" class="lang-toggle" id="btn-lang-switch" aria-label="Switch language">中文</button>
       </nav>
     </div>
   </header>
@@ -93,7 +91,7 @@
           <!-- High-Density Recent News Box (Co-visible on Screen 1) -->
           <div class="news-box" aria-label="Recent News">
             <div class="news-header">
-              <h2 class="news-title" data-en="Recent News &amp; Highlights" data-zh="近期学术动态 · Recent News">Recent News &amp; Highlights</h2>
+              <h2 class="eyebrow-heading" data-en="Updates" data-zh="近期动态">Updates</h2>
             </div>
             <ul class="news-list">
               <li class="news-item">
@@ -138,179 +136,173 @@
     </section>
 
     <!-- Three Crisp Research Pillars (Replaces Clipped ECharts Skill Bubbles) -->
-    <section id="research" class="academic-section">
-      <div class="section-head">
-        <h2 class="section-title" data-en="Research Agenda" data-zh="核心研究版图 · Research Agenda">Research Agenda</h2>
-        <span class="section-sub" data-en="Bridging human mobility physics, trustworthy GeoAI, and collective social dynamics" data-zh="贯通城市移动性统计物理、可信地理空间智能与群体社会网络动力学">Bridging human mobility physics, trustworthy GeoAI, and collective social dynamics</span>
+        <section id="explorers" class="ed-section">
+      <div class="sec-bar">
+        <h2 class="sec-heading" data-en="Interactive Research &amp; Visual Essays" data-zh="交互研究与可视叙事">Interactive Research &amp; Visual Essays</h2>
       </div>
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR I · MOBILITY &amp; RESILIENCE</div>
-          <h3 class="pillar-name" data-en="Human Mobility &amp; Disaster Dynamics" data-zh="人类移动性与灾害涨落动力学">Human Mobility &amp; Disaster Dynamics</h3>
-          <p class="pillar-desc"
-             data-en="Fluctuation-response laws of everyday routines, nonlinear neighbourhood aggregation gaps, post-disaster trip redistribution, and equitable multimodal urban transport."
-             data-zh="日常移动涨落—响应统计物理机制、非线性社区聚合盲区、灾后出行距离重分布，以及多模式公共交通效率与公平性评估。">
-            Fluctuation-response laws of everyday routines, nonlinear neighbourhood aggregation gaps, post-disaster trip redistribution, and equitable multimodal urban transport.
-          </p>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR II · GEOAI &amp; SPATIAL SCALE</div>
-          <h3 class="pillar-name" data-en="Trustworthy GeoAI &amp; Synthetic Populations" data-zh="地理空间智能与生成式人口底座">Trustworthy GeoAI &amp; Synthetic Populations</h3>
-          <p class="pillar-desc"
-             data-en="Scale-matched physical adaptation of vision foundation models, uncertain geographic context (UGCoP), diffusion-based synthetic populations, and quantum-inspired trajectory queries."
-             data-zh="视觉基础模型的尺度匹配物理先验适配、不确定地理情境问题（UGCoP）、生成式扩散合成人口，以及混合量子轨迹范围索引。">
-            Scale-matched physical adaptation of vision foundation models, uncertain geographic context (UGCoP), diffusion-based synthetic populations, and quantum-inspired trajectory queries.
-          </p>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR III · COLLECTIVE NETWORKS</div>
-          <h3 class="pillar-name" data-en="Collective Emotion &amp; Complex Networks" data-zh="群体情绪相变与复杂社会网络">Collective Emotion &amp; Complex Networks</h3>
-          <p class="pillar-desc"
-             data-en="Phase transitions and early-warning precursors in multi-channel information ecosystems, public sentiment adaptation during crises, and multilayer urban economic networks."
-             data-zh="多信道反馈竞争下的群体情绪极化相变与早期预警指标、公共危机舆论演化网络，以及多层城市经济韧性网络建模。">
-            Phase transitions and early-warning precursors in multi-channel information ecosystems, public sentiment adaptation during crises, and multilayer urban economic networks.
-          </p>
-        </div>
+
+      <article class="featured-essay">
+        <div class="essay-meta" data-en="December 2026 · Interactive Research Companion" data-zh="2026 年 12 月 · 论文配套交互研究长文">December 2026 · Interactive Research Companion</div>
+        <h3 class="essay-title">
+          <a href="./projects/FFR_mobility/index.html"
+             data-en="Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters"
+             data-zh="日常移动起伏揭示灾害下的隐蔽社区脆弱性">
+            Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters
+          </a>
+        </h3>
+        <p class="essay-summary"
+           data-en="Across 975,092 resident records in 18 US disasters, neighbours who go out almost daily cut back less during blackouts than alternating neighbours (+4.28 pp within the same tract)—revealing how spatial averages mask routine constraints before hazards strike. Includes a real-time 3D twin-district blackout simulation and census-tract explorer."
+           data-zh="基于美国 18 场灾害的 97.5 万条追踪居民记录，同普查区内几乎每天外出的居民在停电期降幅反而比规律交替的邻居更小（+4.28 pp），揭示空间均值如何在灾前掩盖生计与出行约束。内嵌双社区三维停电仿真与普查区交互地图。">
+          Across 975,092 resident records in 18 US disasters, neighbours who go out almost daily cut back less during blackouts than alternating neighbours (+4.28 pp within the same tract)—revealing how spatial averages mask routine constraints before hazards strike. Includes a real-time 3D twin-district blackout simulation and census-tract explorer.
+        </p>
+        <a class="featured-figure-link" href="./projects/FFR_mobility/index.html">
+          <img src="./projects/FFR_mobility/assets/fig_1_paper.png" alt="Eighteen US disasters across 16 states and nonlinear neighbourhood routine aggregation" loading="lazy" />
+        </a>
+      </article>
+
+      <div class="explorer-feed">
+        <article class="explorer-row">
+          <a class="explorer-thumb" href="./projects/disaster_redistribution/index.html">
+            <img src="./projects/disaster_redistribution/assets/preview_card.png" alt="Trip-distance redistribution during urban disaster recovery" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="2026 · Interactive Companion" data-zh="2026 · 论文配套交互系统">2026 · Interactive Companion</div>
+            <h3 class="explorer-title">
+              <a href="./projects/disaster_redistribution/index.html" data-en="A dominant pattern of trip-distance redistribution during urban disaster recovery" data-zh="城市灾后恢复期出行距离重分布的主导模式">A dominant pattern of trip-distance redistribution during urban disaster recovery</a>
+            </h3>
+            <p class="explorer-desc" data-en="Interactive companion explorer across seven U.S. hurricanes and urban floods: baseline-percentile distance redistribution, opportunity-distance coupling, and fixed-panel visited socioeconomic contexts." data-zh="覆盖美国 7 场飓风与城市洪涝的交互配套网页：基线分位出行距离重分布、机会—距离耦合，以及固定居民面板的到访地社会经济情境。">Interactive companion explorer across seven U.S. hurricanes and urban floods: baseline-percentile distance redistribution, opportunity-distance coupling, and fixed-panel visited socioeconomic contexts.</p>
+          </div>
+        </article>
+
+        <article class="explorer-row">
+          <a class="explorer-thumb" href="./projects/Covid_fatigue/index.html">
+            <img src="./projects/Covid_fatigue/assets/first_page.png" alt="Tale of Two Cities: Pandemic Fatigue in Wuhan and Shanghai" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="2024 · Humanities &amp; Social Sciences Communications" data-zh="2024 · Nature 子刊 HSSC 配套交互叙事">2024 · Humanities &amp; Social Sciences Communications</div>
+            <h3 class="explorer-title">
+              <a href="./projects/Covid_fatigue/index.html" data-en="Tale of Two Cities: Public Sentiment &amp; Pandemic Fatigue in Wuhan and Shanghai" data-zh="双城记：武汉与上海疫情周期中的公众情绪演化">Tale of Two Cities: Public Sentiment &amp; Pandemic Fatigue in Wuhan and Shanghai</a>
+            </h3>
+            <p class="explorer-desc" data-en="Scrollytelling visual essay tracing semantic networks and divergent public adaptation across containment waves." data-zh="基于大规模社交媒体语义网络追踪两座超大城市的情绪演化与心理适应轨迹。">Scrollytelling visual essay tracing semantic networks and divergent public adaptation across containment waves.</p>
+          </div>
+        </article>
+
+        <article class="explorer-row">
+          <a class="explorer-thumb" href="./projects/Sharingbike/Morning_bike_sharing.html">
+            <img src="./assets/images/sharing_bike_morning.png" alt="Multimodal Transit and Bike-Sharing OD Networks in Shenzhen" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="2024 · Sustainable Cities and Society" data-zh="2024 · Sustainable Cities and Society 配套地图">2024 · Sustainable Cities and Society</div>
+            <h3 class="explorer-title">
+              <a href="./projects/Sharingbike/Morning_bike_sharing.html" data-en="Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen" data-zh="深圳公共交通与共享单车多尺度联运网络">Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen</a>
+            </h3>
+            <p class="explorer-desc" data-en="Interactive origin-destination flow explorer examining multiscale community structure and accessibility equity." data-zh="早晚高峰多模式联运出行流社区结构与跨尺度空间公平性交互探测。">Interactive origin-destination flow explorer examining multiscale community structure and accessibility equity.</p>
+          </div>
+        </article>
+
+        <article class="explorer-row">
+          <a class="explorer-thumb" id="sys-card-zibo" href="./projects/zibo_digital/index.html">
+            <img src="./projects/zibo_digital/assets/images/zibo_digital.png" alt="The Rise and Fall of Zibo" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="2023 · 8th China Data Journalism Competition Award" data-zh="2023 · 第八届中国数据新闻大赛获奖作品">2023 · 8th China Data Journalism Competition Award</div>
+            <h3 class="explorer-title">
+              <a href="./projects/zibo_digital/index.html" data-en="The Rise and Fall of Zibo: Viral Attention &amp; Urban Spillover" data-zh="淄博热度兴衰：城市网络注意力与经济外溢叙事">The Rise and Fall of Zibo: Viral Attention &amp; Urban Spillover</a>
+            </h3>
+            <p class="explorer-desc" data-en="Data journalism investigation into short-lived digital attention surges and local service-sector dynamics." data-zh="追踪现象级城市网络注意力爆发、线下消费承载与热度退潮的数据新闻作品。">Data journalism investigation into short-lived digital attention surges and local service-sector dynamics.</p>
+          </div>
+        </article>
+
+        <article class="explorer-row">
+          <a class="explorer-thumb" href="./projects/taxi_pm25/index.html">
+            <img src="./assets/images/taxi_pm.png" alt="Mobile Taxi Trajectories and Fine-Scale PM2.5 in Jinan" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="Spatial Environmental Sensing · Jinan" data-zh="城市移动环境感知 · 济南">Spatial Environmental Sensing · Jinan</div>
+            <h3 class="explorer-title">
+              <a href="./projects/taxi_pm25/index.html" data-en="Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 Exposure Fields" data-zh="济南出租车移动感知轨迹与细粒度 PM2.5 暴露场">Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 Exposure Fields</a>
+            </h3>
+            <p class="explorer-desc" data-en="3D spatiotemporal visualization coupling vehicle trajectory flows with street-level air quality monitoring." data-zh="耦合城市出租车三维时空轨迹流与街道级空气质量监测场的交互可视化。">3D spatiotemporal visualization coupling vehicle trajectory flows with street-level air quality monitoring.</p>
+          </div>
+        </article>
+
+        <article class="explorer-row">
+          <a class="explorer-thumb" href="./projects/sz_trips/index.html">
+            <img src="./assets/images/track.png" alt="Shenzhen 3D Mobility Flows and Building Morphology" loading="lazy" />
+          </a>
+          <div class="explorer-text">
+            <div class="essay-meta" data-en="WebGL Urban Morphology · Shenzhen" data-zh="三维城市形态与交通流 · 深圳">WebGL Urban Morphology · Shenzhen</div>
+            <h3 class="explorer-title">
+              <a href="./projects/sz_trips/index.html" data-en="Shenzhen 3D Mobility Flows &amp; Building Morphology" data-zh="深圳三维建筑形态与动态轨迹流可视分析">Shenzhen 3D Mobility Flows &amp; Building Morphology</a>
+            </h3>
+            <p class="explorer-desc" data-en="High-frame-rate WebGL trajectory rendering across Shenzhen's three-dimensional built environment." data-zh="深圳三维建成环境底图上的城市动态交通轨迹流 WebGL 渲染。">High-frame-rate WebGL trajectory rendering across Shenzhen's three-dimensional built environment.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- Peer-Reviewed Publications + Under Review Strip (No Working Papers) -->
-    <section id="publications" class="academic-section">
-      <div class="section-head">
+    <section id="publications" class="ed-section">
+      <div class="sec-bar">
+        <h2 class="sec-heading" data-en="Publications" data-zh="发表论文">Publications</h2>
+        <div class="plain-filters" role="tablist">
+          <button type="button" class="filter-link active" data-filter="all" data-en="All (7)" data-zh="全部 (7)">All (7)</button>
+          <span class="sep">/</span>
+          <button type="button" class="filter-link" data-filter="journal" data-en="Journals (4)" data-zh="期刊 (4)">Journals (4)</button>
+          <span class="sep">/</span>
+          <button type="button" class="filter-link" data-filter="conference" data-en="Conferences (3)" data-zh="会议 (3)">Conferences (3)</button>
+        </div>
+      </div>
+
+      <div id="pub-list-host" class="bib-list"></div>
+
+      <div class="ur-minimal">
+        <div class="ur-minimal-head">
+          <h3 class="eyebrow-heading" data-en="Manuscripts Under Review" data-zh="在审稿件">Manuscripts Under Review</h3>
+          <span class="ur-quiet-note" data-en="Titles withheld online during double-blind review" data-zh="双盲审稿期间隐去在线具体标题">Titles withheld online during double-blind review</span>
+        </div>
+        <ul id="under-review-host" class="ur-lines"></ul>
+      </div>
+    </section>
+
+    <section id="notes" class="ed-section" style="border-bottom:none">
+      <div class="two-col-editorial">
         <div>
-          <h2 class="section-title" data-en="Peer-Reviewed Publications" data-zh="发表论文 · Peer-Reviewed Publications">Peer-Reviewed Publications</h2>
-          <span class="section-sub" data-en="Published &amp; accepted journal articles and refereed conference proceedings · Click BibTeX for citation" data-zh="已发表与接收的同行评审期刊及会议论文 · 点击 BibTeX 可直接展开复制引用">Published &amp; accepted journal articles and refereed conference proceedings · Click BibTeX for citation</span>
-        </div>
-        <div class="filter-tabs" role="tablist">
-          <button type="button" class="tab-btn active" data-filter="all" data-en="All Published (7)" data-zh="全部已发表 (7)">All Published (7)</button>
-          <button type="button" class="tab-btn" data-filter="journal" data-en="Journal Articles (4)" data-zh="期刊论文 (4)">Journal Articles (4)</button>
-          <button type="button" class="tab-btn" data-filter="conference" data-en="Conference Papers (3)" data-zh="会议论文 (3)">Conference Papers (3)</button>
-        </div>
-      </div>
-      <div id="pub-list-host" class="pub-list"></div>
-
-      <!-- Double-Blind-Safe Manuscripts Under Review Strip -->
-      <div class="under-review-block">
-        <div class="ur-head">
-          <h3 class="ur-title" data-en="Selected Manuscripts Under Peer Review" data-zh="在审期刊论文 · Manuscripts Under Review">Selected Manuscripts Under Peer Review</h3>
-          <span class="ur-note" data-en="Titles anonymized online during double-blind review; drafts available upon academic request" data-zh="双盲审稿期间隐去在线具体标题，学术交流可邮件索取稿件">Titles anonymized online during double-blind review; drafts available upon academic request</span>
-        </div>
-        <div id="under-review-host" class="ur-grid"></div>
-      </div>
-    </section>
-
-    <!-- Interactive Visual Explorers, including disaster_redistribution -->
-    <section id="interactive" class="academic-section">
-      <div class="section-head">
-        <h2 class="section-title" data-en="Interactive Urban &amp; Social Explorers" data-zh="交互式科学可视分析系统 · Interactive Systems">Interactive Urban &amp; Social Explorers</h2>
-        <span class="section-sub" data-en="Companion scrollytelling systems, 3D simulations, and spatial trajectory visual analytics" data-zh="论文配套三维仿真沙盒、空间轨迹可视分析与数据新闻获奖作品（点击卡片直接进入）">Companion scrollytelling systems, 3D simulations, and spatial trajectory visual analytics</span>
-      </div>
-      <div class="systems-grid">
-        <a class="sys-card" href="./projects/disaster_redistribution/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./projects/disaster_redistribution/assets/preview_card.png" alt="Trip-distance redistribution during urban disaster recovery" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">2026 · Interactive Companion</span>
-            <h3 class="sys-title" data-en="A dominant pattern of trip-distance redistribution during urban disaster recovery" data-zh="城市灾后恢复期出行距离重分布的主导模式">A dominant pattern of trip-distance redistribution during urban disaster recovery</h3>
-            <p class="sys-desc" data-en="Interactive companion explorer across seven U.S. hurricanes and urban floods: baseline-percentile distance redistribution, opportunity-distance coupling, and fixed-panel visited socioeconomic contexts." data-zh="覆盖美国 7 场飓风与城市洪涝的交互配套网页：基线分位出行距离重分布、机会—距离耦合，以及固定居民面板的到访地社会经济情境。">Interactive companion explorer across seven U.S. hurricanes and urban floods: baseline-percentile distance redistribution, opportunity-distance coupling, and fixed-panel visited socioeconomic contexts.</p>
+          <div class="sec-bar">
+            <h2 class="sec-heading" data-en="Academic Background" data-zh="教育与研究经历">Academic Background</h2>
           </div>
-        </a>
-
-        <a class="sys-card" href="./projects/FFR_mobility/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./projects/FFR_mobility/assets/cover_ffr_mobility.png" alt="FFR 3D Mobility Fluctuation Sandbox" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">2026 · 3D Sandbox &amp; Census Vector Web</span>
-            <h3 class="sys-title" data-en="Everyday Mobility Fluctuations Across 18 US Disasters" data-zh="全美 18 场灾害日常移动涨落与 3D 双城停电沙盒">Everyday Mobility Fluctuations Across 18 US Disasters</h3>
-            <p class="sys-desc" data-en="60fps isometric 3D twin-district blackout simulation paired with empirical validation across 975,092 resident records." data-zh="60fps 三维等轴双城停电微观仿真与 97.5 万居民实证交互地图。">60fps isometric 3D twin-district blackout simulation paired with empirical validation across 975,092 resident records.</p>
-          </div>
-        </a>
-
-        <a class="sys-card" href="./projects/Covid_fatigue/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./projects/Covid_fatigue/assets/first_page.png" alt="Tale of Two Cities Pandemic Fatigue" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">2024 · Nature Portfolio HSSC Companion</span>
-            <h3 class="sys-title" data-en="Tale of Two Cities: Pandemic Fatigue in Wuhan &amp; Shanghai" data-zh="双城记：武汉与上海疫情管控情绪演化交互叙事">Tale of Two Cities: Pandemic Fatigue in Wuhan &amp; Shanghai</h3>
-            <p class="sys-desc" data-en="Interactive scrollytelling visual essay tracing public sentiment transitions and semantic networks across containment waves." data-zh="追踪两座超大城市在疫情周期中的情绪网络演化与社会心理韧性。">Interactive scrollytelling visual essay tracing public sentiment transitions and semantic networks across containment waves.</p>
-          </div>
-        </a>
-
-        <a class="sys-card" href="./projects/Sharingbike/Morning_bike_sharing.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./assets/images/sharing_bike_morning.png" alt="Shenzhen Multimodal Bike-Sharing OD" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">2024 · Sustainable Cities &amp; Society</span>
-            <h3 class="sys-title" data-en="Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen" data-zh="深圳公共交通与共享单车多尺度联运 OD 网络">Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen</h3>
-            <p class="sys-desc" data-en="Spatial network explorer detecting multiscale community structures and accessibility equity in morning commute flows." data-zh="探测早高峰多模式出行流的社区结构与跨尺度可达性公平。">Spatial network explorer detecting multiscale community structures and accessibility equity in morning commute flows.</p>
-          </div>
-        </a>
-
-        <a class="sys-card" href="./projects/zibo_digital/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./projects/zibo_digital/assets/images/zibo_digital.png" alt="The Rise and Fall of Zibo" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">Award Winner · Digital Journalism Viz</span>
-            <h3 class="sys-title" data-en="The Rise and Fall of Zibo: Urban Socio-Economic Dynamics" data-zh="淄博热度兴衰：城市社会经济注意力动力学">The Rise and Fall of Zibo: Urban Socio-Economic Dynamics</h3>
-            <p class="sys-desc" data-en="Award-winning interactive data journalism investigation modeling viral urban attention and economic spillover." data-zh="获数字新闻可视化奖项的城市爆款注意力演化与经济外溢交互作品。">Award-winning interactive data journalism investigation modeling viral urban attention and economic spillover.</p>
-          </div>
-        </a>
-
-        <a class="sys-card" href="./projects/taxi_pm25/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./assets/images/taxi_pm.png" alt="Jinan Taxi Tracks and PM2.5" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">Mobile Environmental Sensing</span>
-            <h3 class="sys-title" data-en="Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 in Jinan" data-zh="济南出租车移动感知轨迹与细粒度 PM2.5 时空分布">Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 in Jinan</h3>
-            <p class="sys-desc" data-en="3D spatiotemporal visualization coupling urban vehicle trajectories with fine-grained air pollution exposure fields." data-zh="耦合城市出租车三维轨迹流与细粒度空气污染暴露场的时空可视分析。">3D spatiotemporal visualization coupling urban vehicle trajectories with fine-grained air pollution exposure fields.</p>
-          </div>
-        </a>
-
-        <a class="sys-card" href="./projects/sz_trips/index.html" style="text-decoration:none">
-          <div class="sys-thumb"><img src="./assets/images/track.png" alt="Shenzhen 3D Taxi Tracks and Buildings" loading="lazy" /></div>
-          <div class="sys-body">
-            <span class="sys-tag">3D Urban Morphology &amp; Flows</span>
-            <h3 class="sys-title" data-en="Shenzhen 3D Mobility Flows &amp; Building Morphology" data-zh="深圳城市三维建筑形态与动态出租车轨迹流">Shenzhen 3D Mobility Flows &amp; Building Morphology</h3>
-            <p class="sys-desc" data-en="WebGL dynamic trajectory rendering across Shenzhen's 3D built environment." data-zh="深圳三维建成环境下的高帧率城市动态交通流 WebGL 可视化。">WebGL dynamic trajectory rendering across Shenzhen's 3D built environment.</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- Academic Trajectory, Mathematical Notes (posts/*) & Talks (presentations/*) -->
-    <section id="notes" class="academic-section" style="border-bottom:none">
-      <div class="cv-notes-grid">
-        <div>
-          <div class="section-head">
-            <h2 class="section-title" data-en="Education &amp; Academic Appointments" data-zh="教育背景与研究经历">Education &amp; Academic Appointments</h2>
-          </div>
-          <ul class="timeline-list">
-            <li class="tl-row">
-              <span class="tl-year">2025 – Present</span>
-              <div class="tl-main">
-                <strong data-en="Ph.D. Student, Urban Governance and Design (UGOD)" data-zh="城市治理与设计学域 (UGOD) · 博士研究生">Ph.D. Student, Urban Governance and Design (UGOD)</strong>
-                <span data-en="Society Hub, The Hong Kong University of Science and Technology (Guangzhou)" data-zh="香港科技大学（广州）社会枢纽">Society Hub, The Hong Kong University of Science and Technology (Guangzhou)</span>
+          <ul class="cv-rows">
+            <li>
+              <span class="cv-yr">2025 –</span>
+              <div>
+                <strong data-en="Ph.D. Student, Urban Governance and Design" data-zh="城市治理与设计学域 (UGOD) 博士研究生">Ph.D. Student, Urban Governance and Design</strong>
+                <span data-en="The Hong Kong University of Science and Technology (Guangzhou)" data-zh="香港科技大学（广州）社会枢纽">The Hong Kong University of Science and Technology (Guangzhou)</span>
               </div>
             </li>
-            <li class="tl-row">
-              <span class="tl-year">2024.06 – 09</span>
-              <div class="tl-main">
-                <strong data-en="Full-Time Research Assistant · ISEIS, CUHK" data-zh="香港中文大学太空与地球信息科学研究所 (ISEIS) · 全职研究助理">Full-Time Research Assistant · ISEIS, CUHK</strong>
-                <span data-en="Supervised by Prof. Mei-Po Kwan · Hong Kong Smart Traffic Fund (PSRI/44/2208/PR)" data-zh="导师：关美宝教授（Prof. Mei-Po Kwan）· 香港智慧交通基金项目">Supervised by Prof. Mei-Po Kwan · Hong Kong Smart Traffic Fund (PSRI/44/2208/PR)</span>
+            <li>
+              <span class="cv-yr">2024</span>
+              <div>
+                <strong data-en="Research Assistant, ISEIS" data-zh="太空与地球信息科学研究所 (ISEIS) 全职研究助理">Research Assistant, ISEIS</strong>
+                <span data-en="The Chinese University of Hong Kong (Advisor: Prof. Mei-Po Kwan)" data-zh="香港中文大学（导师：关美宝教授）">The Chinese University of Hong Kong (Advisor: Prof. Mei-Po Kwan)</span>
               </div>
             </li>
-            <li class="tl-row">
-              <span class="tl-year">2022 – 2025</span>
-              <div class="tl-main">
-                <strong data-en="M.Sc. in Journalism and Communication" data-zh="新闻与传播学硕士（计算传播与健康/政治传播方向）">M.Sc. in Journalism and Communication</strong>
-                <span data-en="Lanzhou University · Computational Social Science &amp; Complex Networks" data-zh="兰州大学">Lanzhou University · Computational Social Science &amp; Complex Networks</span>
+            <li>
+              <span class="cv-yr">2022 – 25</span>
+              <div>
+                <strong data-en="M.Sc., Computational Communication" data-zh="新闻与传播学硕士（计算传播方向）">M.Sc., Computational Communication</strong>
+                <span data-en="Lanzhou University" data-zh="兰州大学">Lanzhou University</span>
               </div>
             </li>
-            <li class="tl-row">
-              <span class="tl-year">2020 – 2023</span>
-              <div class="tl-main">
-                <strong data-en="Part-Time Research Assistant · SMC, Shanghai Jiao Tong University" data-zh="上海交通大学媒体与传播学院 (SMC) · 兼职研究助理">Part-Time Research Assistant · SMC, Shanghai Jiao Tong University</strong>
-                <span data-en="Supervised by Prof. Xueqing Li · Computational &amp; Political Communication" data-zh="合作导师：李雪晴教授 · 社交媒体情绪传播与计算政治传播">Supervised by Prof. Xueqing Li · Computational &amp; Political Communication</span>
+            <li>
+              <span class="cv-yr">2020 – 23</span>
+              <div>
+                <strong data-en="Part-Time Research Assistant, SMC" data-zh="媒体与传播学院兼职研究助理">Part-Time Research Assistant, SMC</strong>
+                <span data-en="Shanghai Jiao Tong University (with Prof. Xueqing Li)" data-zh="上海交通大学（合作导师：李雪晴教授）">Shanghai Jiao Tong University (with Prof. Xueqing Li)</span>
               </div>
             </li>
-            <li class="tl-row">
-              <span class="tl-year">2017 – 2021</span>
-              <div class="tl-main">
-                <strong data-en="B.A. in Public Administration" data-zh="公共管理学学士（计算社会科学与政治社会学）">B.A. in Public Administration</strong>
+            <li>
+              <span class="cv-yr">2017 – 21</span>
+              <div>
+                <strong data-en="B.A., Public Administration" data-zh="公共管理学学士">B.A., Public Administration</strong>
                 <span data-en="Sun Yat-sen University" data-zh="中山大学">Sun Yat-sen University</span>
               </div>
             </li>
@@ -318,25 +310,25 @@
         </div>
 
         <div>
-          <div class="section-head">
-            <h2 class="section-title" data-en="Talks &amp; Mathematical Notes" data-zh="学术报告与统计物理读书札记">Talks &amp; Mathematical Notes</h2>
+          <div class="sec-bar">
+            <h2 class="sec-heading" data-en="Talks &amp; Notes" data-zh="报告与物理札记">Talks &amp; Notes</h2>
           </div>
-          <ul class="notes-list">
-            <li class="note-item">
-              <span class="note-meta">ORAL PRESENTATION · ISPRS GEOSPATIAL WEEK · CAIRO, EGYPT</span>
-              <a class="note-title" href="./presentations/ISPRS.html">Spatio-Temporal Analysis of Urban Economic Resilience During COVID-19 with Multilayer Complex Networks →</a>
+          <ul class="note-rows">
+            <li>
+              <span class="note-yr">Talk · 2023</span>
+              <a href="./presentations/ISPRS.html">Spatio-Temporal Analysis of Urban Economic Resilience During COVID-19 (ISPRS Geospatial Week, Cairo) →</a>
             </li>
-            <li class="note-item">
-              <span class="note-meta">NETWORK DYNAMICS NOTE I · MASTER EQUATION</span>
-              <a class="note-title" href="./posts/top_down_model/">Top-down Dynamics Model: The Master Equation on Networks →</a>
+            <li>
+              <span class="note-yr">Note I</span>
+              <a href="./posts/top_down_model/">Top-down Dynamics Model: The Master Equation on Networks →</a>
             </li>
-            <li class="note-item">
-              <span class="note-meta">NETWORK DYNAMICS NOTE II · PERCOLATION THEORY</span>
-              <a class="note-title" href="./posts/percolation/">Percolation Model on Virus Propagation Networks →</a>
+            <li>
+              <span class="note-yr">Note II</span>
+              <a href="./posts/percolation/">Percolation Model on Virus Propagation Networks →</a>
             </li>
-            <li class="note-item">
-              <span class="note-meta">NETWORK DYNAMICS NOTE III · MEAN-FIELD APPROXIMATION</span>
-              <a class="note-title" href="./posts/mean_field/">Mean-Field Model for Homogeneous Networks →</a>
+            <li>
+              <span class="note-yr">Note III</span>
+              <a href="./posts/mean_field/">Mean-Field Model for Homogeneous Networks →</a>
             </li>
           </ul>
         </div>

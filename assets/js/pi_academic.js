@@ -1,179 +1,129 @@
 (function () {
   "use strict";
 
-  // Strictly Peer-Reviewed Published / Accepted Journal & Conference Papers (Zero Working Papers)
+  // Peer-Reviewed Published / Accepted Papers — Pure Scholarly Bibliography (Zero Synthetic Thumbnails, Zero Blurbs)
   const PUBLICATIONS = [
     {
       id: "isprs2027",
+      year: "2027",
       type: "journal",
-      venue_en: "ISPRS Journal of Photogrammetry and Remote Sensing · Vol. 243, 140–159 (2027)",
-      venue_zh: "ISPRS Journal of Photogrammetry and Remote Sensing · Vol. 243, 140–159 (2027)",
-      badge_en: "Journal Article",
-      badge_zh: "遥感与 GeoAI 顶刊",
-      badgeClass: "badge-interactive",
-      title_en: "GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models",
-      title_zh: "GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models",
+      title: "GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models",
       authors_html: 'Zhihang Liu, Mei-Po Kwan, <span class="me-author">Jinlin Wu</span>, Hao Li',
-      takeaway_en: "Aligning geophysical priors with the operative candidate-body decision unit (~207 m) rather than 10 m pixels cuts cross-domain false-positive error by 23.99% (+14.2% relative IoU) across 55 global landslide events.",
-      takeaway_zh: "将地形、岩性与降雨触发先验匹配至滑坡候选体决策单元（约 207 m）而非 10 m 像元网格，在全球 55 场滑坡跨域测试中消除 23.99% 的误报误差（相对 IoU 提升 14.2%）。",
-      thumb: "./assets/thumbs/thumb_geophys_adapter.png",
+      journal: "ISPRS Journal of Photogrammetry and Remote Sensing",
+      detail: "243, 140–159",
       primaryUrl: "https://doi.org/10.1016/j.isprsjprs.2026.09.035",
       links: [
-        { label_en: "DOI (ISPRS JPRS)", label_zh: "期刊全文 (DOI)", url: "https://doi.org/10.1016/j.isprsjprs.2026.09.035" },
-        { label_en: "Code", label_zh: "开源代码", url: "https://github.com/Liu-Zhihang/geophysadapter" }
+        { label_en: "DOI", label_zh: "DOI", url: "https://doi.org/10.1016/j.isprsjprs.2026.09.035" },
+        { label_en: "Code", label_zh: "Code", url: "https://github.com/Liu-Zhihang/geophysadapter" }
       ],
       bibtex: "@article{liu2027geophysadapter,\n  title   = {GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models},\n  author  = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin and Li, Hao},\n  journal = {ISPRS Journal of Photogrammetry and Remote Sensing},\n  volume  = {243},\n  pages   = {140--159},\n  year    = {2027},\n  doi     = {10.1016/j.isprsjprs.2026.09.035}\n}"
     },
     {
       id: "chaos2026",
+      year: "2026",
       type: "journal",
-      venue_en: "Chaos, Solitons & Fractals · Vol. 208, 118303 (2026)",
-      venue_zh: "Chaos, Solitons & Fractals · Vol. 208, 118303 (2026)",
-      badge_en: "First Author · Journal",
-      badge_zh: "第一作者 · 期刊论文",
-      badgeClass: "badge-first",
-      title_en: "Competing feedback channels drive phase transitions in collective emotion",
-      title_zh: "Competing feedback channels drive phase transitions in collective emotion",
+      title: "Competing feedback channels drive phase transitions in collective emotion",
       authors_html: '<span class="me-author">Jinlin Wu</span>, Zhihang Liu',
-      takeaway_en: "Models collective emotion under competing stabilizing mainstream media and amplifying user-generated feedback, demonstrating analytically and empirically that rising engagement intensity precedes abrupt polarization tipping points.",
-      takeaway_zh: "构建主流媒体稳态反馈与用户生成内容放大反馈竞争下的集体情绪相变模型，从理论、多智能体仿真与社交媒体实证揭示参与强度上升是极化突变的早期预警信号。",
-      thumb: "./assets/thumbs/thumb_collective_emotion.png",
+      journal: "Chaos, Solitons & Fractals",
+      detail: "208, 118303",
       primaryUrl: "http://www.sciencedirect.com/science/article/pii/S0960077926004443",
       links: [
-        { label_en: "ScienceDirect", label_zh: "期刊全文", url: "http://www.sciencedirect.com/science/article/pii/S0960077926004443" },
-        { label_en: "RePEc Index", label_zh: "文献索引", url: "https://ideas.repec.org/a/eee/chsofr/v208y2026ip3s0960077926004443.html" }
+        { label_en: "Paper", label_zh: "全文", url: "http://www.sciencedirect.com/science/article/pii/S0960077926004443" }
       ],
       bibtex: "@article{wu2026competing,\n  title   = {Competing feedback channels drive phase transitions in collective emotion},\n  author  = {Wu, Jinlin and Liu, Zhihang},\n  journal = {Chaos, Solitons \\& Fractals},\n  volume  = {208},\n  pages   = {118303},\n  year    = {2026},\n  doi     = {10.1016/j.chaos.2026.118303}\n}"
     },
     {
       id: "qspatial2026",
+      year: "2026",
       type: "conference",
-      venue_en: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (2026)",
-      venue_zh: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (2026)",
-      badge_en: "ACM Conference",
-      badge_zh: "ACM 会议论文",
-      badgeClass: "badge-interactive",
-      title_en: "Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data",
-      title_zh: "Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data",
+      title: "Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data",
       authors_html: 'Hao Li, Zhihang Liu, Liwei Zou, <span class="me-author">Jinlin Wu</span>, Wufan Zhao',
-      takeaway_en: "Formulates quantum-inspired and hybrid quantum range query primitives for spatiotemporal-semantic trajectory indexing across multi-scale urban mobility workloads.",
-      takeaway_zh: "提出面向时空语义轨迹数据的混合量子范围查询原语，为大规模人类移动性分析与地理基础模型检索提供加速索引底座。",
-      thumb: "./assets/thumbs/thumb_qspatial_qrq.png",
+      journal: "ACM SIGSPATIAL Q-Spatial '26",
+      detail: "pp. 16–20",
       primaryUrl: "https://doi.org/10.1145/3849728.3849843",
       links: [
-        { label_en: "DOI (ACM)", label_zh: "ACM 全文 (DOI)", url: "https://doi.org/10.1145/3849728.3849843" }
+        { label_en: "DOI", label_zh: "DOI", url: "https://doi.org/10.1145/3849728.3849843" }
       ],
       bibtex: "@inproceedings{li2026quantum,\n  title     = {Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data},\n  author    = {Li, Hao and Liu, Zhihang and Zou, Liwei and Wu, Jinlin and Zhao, Wufan},\n  booktitle = {Proceedings of the 2nd ACM SIGSPATIAL International Workshop on Quantum Computing and Quantum-Inspired Technologies for Spatial Data Systems (Q-Spatial '26)},\n  pages     = {16--20},\n  year      = {2026},\n  doi       = {10.1145/3849728.3849843}\n}"
     },
     {
       id: "hssc2024",
+      year: "2024",
       type: "journal",
-      venue_en: "Humanities and Social Sciences Communications (Nature Portfolio) · 11, 1104 (2024)",
-      venue_zh: "Humanities and Social Sciences Communications (Nature 子刊) · 11, 1104 (2024)",
-      badge_en: "Journal + Interactive Web",
-      badge_zh: "Nature 子刊 · 含交互系统",
-      badgeClass: "badge-interactive",
-      title_en: "Shifting sentiments: Analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data",
-      title_zh: "Shifting sentiments: Analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data",
+      title: "Shifting sentiments: Analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data",
       authors_html: 'Zhihang Liu, <span class="me-author">Jinlin Wu</span>, Connor Y. H. Wu, Xinming Xia',
-      takeaway_en: "Uncovers divergent trajectories of pandemic fatigue and public sentiment adaptation between Wuhan and Shanghai using large-scale social media semantic networks.",
-      takeaway_zh: "基于大规模微博语义与情绪网络，揭示武汉与上海在疫情管控周期中公众情绪演化与“抗疫疲劳”的差异化动力学机制。",
-      thumb: "./projects/Covid_fatigue/assets/first_page.png",
+      journal: "Humanities and Social Sciences Communications",
+      detail: "11, 1104",
       primaryUrl: "https://doi.org/10.1057/s41599-024-03592-3",
       links: [
-        { label_en: "DOI (Nature Portfolio)", label_zh: "期刊全文 (DOI)", url: "https://doi.org/10.1057/s41599-024-03592-3" },
-        { label_en: "Interactive Story ↗", label_zh: "双城记交互网页 ↗", url: "./projects/Covid_fatigue/index.html", interactive: true },
-        { label_en: "Code", label_zh: "开源代码", url: "https://github.com/Liu-Zhihang/weibosemantic" }
+        { label_en: "DOI", label_zh: "DOI", url: "https://doi.org/10.1057/s41599-024-03592-3" },
+        { label_en: "Interactive ↗", label_zh: "交互长文 ↗", url: "./projects/Covid_fatigue/index.html" },
+        { label_en: "Code", label_zh: "Code", url: "https://github.com/Liu-Zhihang/weibosemantic" }
       ],
       bibtex: "@article{liu2024shifting,\n  title   = {Shifting sentiments: analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data},\n  author  = {Liu, Zhihang and Wu, Jinlin and Wu, Connor Y. H. and Xia, Xinming},\n  journal = {Humanities and Social Sciences Communications},\n  volume  = {11},\n  number  = {1},\n  pages   = {1104},\n  year    = {2024},\n  doi     = {10.1057/s41599-024-03592-3}\n}"
     },
     {
       id: "scs2024",
+      year: "2024",
       type: "journal",
-      venue_en: "Sustainable Cities and Society · Vol. 101, 105096 (2024)",
-      venue_zh: "Sustainable Cities and Society · Vol. 101, 105096 (2024)",
-      badge_en: "Journal + Interactive OD",
-      badge_zh: "期刊论文 · 含交互地图",
-      badgeClass: "badge-interactive",
-      title_en: "Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale",
-      title_zh: "Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale",
+      title: "Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale",
       authors_html: 'Zhihang Liu, Chenyu Fang, Hao Li, <span class="me-author">Jinlin Wu</span>, Lin Zhou, Martin Werner',
-      takeaway_en: "Evaluates multiscale efficiency-equality trade-offs across integrated public transit and bike-sharing origin-destination networks in Shenzhen.",
-      takeaway_zh: "构建多尺度公共交通—共享单车联运网络评估框架，量化深圳城市多模式出行的效率与空间公平性权衡。",
-      thumb: "./assets/images/sharing_bike_morning.png",
+      journal: "Sustainable Cities and Society",
+      detail: "101, 105096",
       primaryUrl: "https://doi.org/10.1016/j.scs.2023.105096",
       links: [
-        { label_en: "DOI (SCS)", label_zh: "期刊全文 (DOI)", url: "https://doi.org/10.1016/j.scs.2023.105096" },
-        { label_en: "Interactive OD Map ↗", label_zh: "多模式 OD 交互地图 ↗", url: "./projects/Sharingbike/Morning_bike_sharing.html", interactive: true },
-        { label_en: "Code", label_zh: "开源代码", url: "https://github.com/Liu-Zhihang/bike-sharing" }
+        { label_en: "DOI", label_zh: "DOI", url: "https://doi.org/10.1016/j.scs.2023.105096" },
+        { label_en: "Interactive ↗", label_zh: "交互地图 ↗", url: "./projects/Sharingbike/Morning_bike_sharing.html" },
+        { label_en: "Code", label_zh: "Code", url: "https://github.com/Liu-Zhihang/bike-sharing" }
       ],
       bibtex: "@article{liu2024efficiency,\n  title   = {Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale},\n  author  = {Liu, Zhihang and Fang, Chenyu and Li, Hao and Wu, Jinlin and Zhou, Lin and Werner, Martin},\n  journal = {Sustainable Cities and Society},\n  volume  = {101},\n  pages   = {105096},\n  year    = {2024},\n  doi     = {10.1016/j.scs.2023.105096}\n}"
     },
     {
       id: "sigspatial2024",
+      year: "2024",
       type: "conference",
-      venue_en: "ACM SIGSPATIAL '24 · pp. 729–732 (2024)",
-      venue_zh: "ACM SIGSPATIAL '24 · pp. 729–732 (2024)",
-      badge_en: "ACM SIGSPATIAL",
-      badge_zh: "空间计算顶会",
-      badgeClass: "badge-interactive",
-      title_en: "Optimal Location of Electric Vehicle Charging Stations Using Geospatial Big Data",
-      title_zh: "Optimal Location of Electric Vehicle Charging Stations Using Geospatial Big Data",
+      title: "Optimal Location of Electric Vehicle Charging Stations Using Geospatial Big Data",
       authors_html: 'Zhihang Liu, Mei-Po Kwan, <span class="me-author">Jinlin Wu</span>',
-      takeaway_en: "Optimizes urban EV charging infrastructure siting by coupling high-resolution trajectory demand with spatial accessibility constraints.",
-      takeaway_zh: "结合高分辨率城市轨迹需求与空间可达性约束，优化城市电动汽车充电基础设施选址布局。",
-      thumb: "./assets/thumbs/thumb_ev_sigspatial24.png",
+      journal: "ACM SIGSPATIAL '24",
+      detail: "pp. 729–732",
       primaryUrl: "https://dblp.org/rec/conf/gis/LiuKW24",
       links: [
-        { label_en: "DBLP / ACM Record", label_zh: "DBLP / ACM 记录", url: "https://dblp.org/rec/conf/gis/LiuKW24" }
+        { label_en: "DBLP", label_zh: "DBLP", url: "https://dblp.org/rec/conf/gis/LiuKW24" }
       ],
       bibtex: "@inproceedings{liu2024optimal,\n  title     = {Optimal Location of Electric Vehicle Charging Stations Using Geospatial Big Data},\n  author    = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin},\n  booktitle = {Proceedings of the 32nd ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL '24)},\n  pages     = {729--732},\n  year      = {2024},\n  doi       = {10.1145/3678717.3700826}\n}"
     },
     {
       id: "isprs2023",
+      year: "2023",
       type: "conference",
-      venue_en: "ISPRS Archives · XLVIII-1/W2-2023, 361–368 (2023)",
-      venue_zh: "ISPRS Archives · XLVIII-1/W2-2023, 361–368 (2023)",
-      badge_en: "Oral Presentation",
-      badge_zh: "ISPRS 口头报告",
-      badgeClass: "badge-interactive",
-      title_en: "Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks",
-      title_zh: "Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks",
+      title: "Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks",
       authors_html: 'Zhihang Liu, <span class="me-author">Jinlin Wu</span>, Hao Li, Martin Werner',
-      takeaway_en: "Quantifies urban economic recovery dynamics under pandemic shocks using multilayer spatial interaction networks.",
-      takeaway_zh: "利用多层空间交互复杂网络刻画疫情冲击下的城市经济韧性与时空恢复动力学。",
-      thumb: "./assets/thumbs/thumb_multilayer_resilience23.png",
+      journal: "ISPRS Archives",
+      detail: "XLVIII-1/W2-2023, 361–368",
       primaryUrl: "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/",
       links: [
-        { label_en: "Paper (ISPRS)", label_zh: "论文全文", url: "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/" },
-        { label_en: "Cairo Oral Talk ↗", label_zh: "开罗大会口头报告 ↗", url: "./presentations/ISPRS.html", interactive: true }
+        { label_en: "Paper", label_zh: "全文", url: "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/" },
+        { label_en: "Slides ↗", label_zh: "报告幻灯 ↗", url: "./presentations/ISPRS.html" }
       ],
       bibtex: "@article{liu2023spatiotemporal,\n  title   = {Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks},\n  author  = {Liu, Zhihang and Wu, Jinlin and Li, Hao and Werner, Martin},\n  journal = {ISPRS Archives},\n  volume  = {XLVIII-1/W2-2023},\n  pages   = {361--368},\n  year    = {2023}\n}"
     }
   ];
 
-  // Double-blind-safe Under Review entries (can be populated with full titles anytime)
   const UNDER_REVIEW = [
     {
-      journal: "Health Communication",
-      status_en: "Under Peer Review",
-      status_zh: "同行评审中 (Under Review)",
-      desc_en: "Computational health communication, emotional dynamics & public risk perception.",
-      desc_zh: "计算健康传播、情绪动力学与公共健康风险感知研究。"
+      journal: "Landscape and Urban Planning",
+      topic_en: "Human-centric visual perception and built-environment exposure in urban landscape planning",
+      topic_zh: "人本视觉空间感知与城市建成环境景观规划研究"
     },
     {
       journal: "Cities",
-      status_en: "Under Peer Review",
-      status_zh: "同行评审中 (Under Review)",
-      desc_en: "Urban governance, spatial inequality & data-driven metropolitan dynamics.",
-      desc_zh: "城市治理、空间不平等与数据驱动的城市复杂系统演化。"
+      topic_en: "Fine-scale metropolitan mobility dynamics and spatial equity in urban governance",
+      topic_zh: "大都市细粒度移动性演化与城市空间治理公平研究"
     },
     {
-      journal: "Landscape and Urban Planning",
-      status_en: "Under Peer Review",
-      status_zh: "同行评审中 (Under Review)",
-      desc_en: "Urban built environment, human-centric spatial perception & environmental planning.",
-      desc_zh: "城市建成环境、人本空间感知与可持续景观城市规划。"
+      journal: "Health Communication",
+      topic_en: "Affective network dynamics and public risk perception during health crises",
+      topic_zh: "公共健康危机中的情绪网络演化与风险感知机制研究"
     }
   ];
 
@@ -192,36 +142,25 @@
 
     host.innerHTML = list
       .map((p) => {
-        const venue = currentLang === "zh" ? p.venue_zh : p.venue_en;
-        const badge = currentLang === "zh" ? p.badge_zh : p.badge_en;
-        const title = currentLang === "zh" ? p.title_zh : p.title_en;
-        const takeaway = currentLang === "zh" ? p.takeaway_zh : p.takeaway_en;
-        const btns = p.links
+        const items = p.links
           .map(
             (lk) =>
-              `<a class="pill-link ${lk.interactive ? "pill-interactive" : ""}" href="${lk.url}">${
-                currentLang === "zh" ? lk.label_zh : lk.label_en
-              }</a>`
+              `<a class="bib-action" href="${lk.url}">${currentLang === "zh" ? lk.label_zh : lk.label_en}</a>`
           )
-          .join("");
+          .concat([
+            `<button type="button" class="bib-action js-bib-toggle" data-bib-id="bib-${p.id}">BibTeX</button>`
+          ]);
 
         return `
-        <article class="pub-row">
-          <a class="pub-thumb-link" href="${p.primaryUrl}">
-            <img src="${p.thumb}" alt="${p.title_en}" loading="lazy" width="196" height="110" />
-          </a>
-          <div class="pub-content">
-            <div class="pub-meta-top">
-              <span class="pub-venue">${venue}</span>
-              <span class="badge-role ${p.badgeClass}">${badge}</span>
-            </div>
-            <h3 class="pub-title"><a href="${p.primaryUrl}">${title}</a></h3>
-            <p class="pub-authors">${p.authors_html}</p>
-            <p class="pub-takeaway">${takeaway}</p>
-            <div class="pub-actions">
-              ${btns}
-              <button type="button" class="pill-link js-bib-toggle" data-bib-id="bib-${p.id}">BibTeX</button>
-            </div>
+        <article class="bib-entry">
+          <div class="bib-year">${p.year}</div>
+          <div class="bib-body">
+            <h3 class="bib-title"><a href="${p.primaryUrl}">${p.title}</a></h3>
+            <p class="bib-authors">${p.authors_html}</p>
+            <p class="bib-venue-line">
+              <em>${p.journal}</em>, ${p.detail}.
+              <span class="bib-links">${items.join('<span class="bib-link-sep">·</span>')}</span>
+            </p>
             <div class="bib-drawer" id="bib-${p.id}">
               <button type="button" class="bib-copy-btn" data-copy-target="code-${p.id}">${
                 currentLang === "zh" ? "复制" : "Copy"
@@ -235,14 +174,12 @@
 
     const urHost = document.getElementById("under-review-host");
     if (urHost) {
-      urHost.innerHTML = UNDER_REVIEW.map(
-        (u) => `
-        <div class="ur-card">
-          <span class="ur-status">${currentLang === "zh" ? u.status_zh : u.status_en}</span>
-          <span class="ur-journal">${u.journal}</span>
-          <p class="ur-domain">${currentLang === "zh" ? u.desc_zh : u.desc_en}</p>
-        </div>`
-      ).join("");
+      urHost.innerHTML = UNDER_REVIEW.map((u) => {
+        if (currentLang === "zh") {
+          return `<li>${u.topic_zh} — 审稿中：<em>${u.journal}</em></li>`;
+        }
+        return `<li>${u.topic_en} — Under review at <em>${u.journal}</em></li>`;
+      }).join("");
     }
 
     host.querySelectorAll(".js-bib-toggle").forEach((btn) => {
@@ -277,10 +214,10 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll(".tab-btn").forEach((btn) => {
+    document.querySelectorAll(".filter-link").forEach((btn) => {
       btn.addEventListener("click", () => {
         currentFilter = btn.getAttribute("data-filter");
-        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".filter-link").forEach((b) => b.classList.toggle("active", b === btn));
         renderPublications();
       });
     });

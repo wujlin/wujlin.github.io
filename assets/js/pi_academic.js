@@ -1,35 +1,14 @@
 (function () {
   "use strict";
 
+  // Strictly Peer-Reviewed Published / Accepted Journal & Conference Papers (Zero Working Papers)
   const PUBLICATIONS = [
-    {
-      id: "ffr2026",
-      type: "preprint",
-      selected: true,
-      venue_en: "Working Paper · Flagship Interactive Companion · 2026",
-      venue_zh: "工作论文 · 旗舰交互可视化系统 · 2026",
-      badge_en: "Interactive 3D & Vector System",
-      badge_zh: "3D 双城沙盒与实证系统",
-      badgeClass: "badge-interactive",
-      title_en: "Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters",
-      title_zh: "Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters（日常移动涨落揭示灾害下隐蔽的社区脆弱性）",
-      authors_html: 'Research Collaboration (<span class="me-author">Jinlin Wu</span> et al.)',
-      takeaway_en: "Across 975,092 tracked resident records in 18 US disasters (10,728 census tracts), within-tract comparisons prove that almost-daily commuters cut back 4.28 pp less than alternating neighbours, showing why smaller outage mobility drops reflect routine constraint rather than resilience.",
-      takeaway_zh: "基于全美 18 场灾害、10,728 个普查区共 975,092 条追踪居民记录，同普查区固定效应证明高频刚性出行者比规律交替邻居少缩减 4.28 个百分点，揭示停电期间更小的出行降幅源于日常刚性约束而非社区韧性。",
-      thumb: "./projects/FFR_mobility/assets/cover_ffr_mobility.png",
-      primaryUrl: "./projects/FFR_mobility/index.html",
-      links: [
-        { label_en: "Interactive 3D & Empirical Explorer ↗", label_zh: "交互式 3D 沙盒与实证网页 ↗", url: "./projects/FFR_mobility/index.html", interactive: true }
-      ],
-      bibtex: "@unpublished{ffr_mobility_2026,\n  title  = {Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters},\n  note   = {Working paper and interactive 3D companion explorer across 18 US disasters (975,092 resident records)},\n  year   = {2026}\n}"
-    },
     {
       id: "isprs2027",
       type: "journal",
-      selected: true,
       venue_en: "ISPRS Journal of Photogrammetry and Remote Sensing · Vol. 243, 140–159 (2027)",
-      venue_zh: "ISPRS Journal of Photogrammetry and Remote Sensing · 243, 140–159 (2027)",
-      badge_en: "Top Remote Sensing / GeoAI",
+      venue_zh: "ISPRS Journal of Photogrammetry and Remote Sensing · Vol. 243, 140–159 (2027)",
+      badge_en: "Journal Article",
       badge_zh: "遥感与 GeoAI 顶刊",
       badgeClass: "badge-interactive",
       title_en: "GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models",
@@ -41,7 +20,6 @@
       primaryUrl: "https://doi.org/10.1016/j.isprsjprs.2026.09.035",
       links: [
         { label_en: "DOI (ISPRS JPRS)", label_zh: "期刊全文 (DOI)", url: "https://doi.org/10.1016/j.isprsjprs.2026.09.035" },
-        { label_en: "arXiv", label_zh: "arXiv 预印本", url: "https://arxiv.org/abs/2608.09325" },
         { label_en: "Code", label_zh: "开源代码", url: "https://github.com/Liu-Zhihang/geophysadapter" }
       ],
       bibtex: "@article{liu2027geophysadapter,\n  title   = {GeoPhysAdapter: Scale-matched geophysical adaptation for cross-domain landslide mapping with vision foundation models},\n  author  = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin and Li, Hao},\n  journal = {ISPRS Journal of Photogrammetry and Remote Sensing},\n  volume  = {243},\n  pages   = {140--159},\n  year    = {2027},\n  doi     = {10.1016/j.isprsjprs.2026.09.035}\n}"
@@ -49,75 +27,31 @@
     {
       id: "chaos2026",
       type: "journal",
-      selected: true,
       venue_en: "Chaos, Solitons & Fractals · Vol. 208, 118303 (2026)",
       venue_zh: "Chaos, Solitons & Fractals · Vol. 208, 118303 (2026)",
-      badge_en: "First Author",
-      badge_zh: "第一作者",
+      badge_en: "First Author · Journal",
+      badge_zh: "第一作者 · 期刊论文",
       badgeClass: "badge-first",
       title_en: "Competing feedback channels drive phase transitions in collective emotion",
       title_zh: "Competing feedback channels drive phase transitions in collective emotion",
       authors_html: '<span class="me-author">Jinlin Wu</span>, Zhihang Liu',
-      takeaway_en: "Models collective emotion under competing stabilizing mainstream media and amplifying user-generated feedback, demonstrating both analytically and empirically that rising engagement intensity precedes abrupt polarization tipping points.",
-      takeaway_zh: "构建主流媒体稳态反馈与用户生成内容放大反馈竞争下的集体情绪相变模型，从平均场理论、多智能体仿真与社交媒体实证揭示参与强度上升是极化突变的早期预警信号。",
+      takeaway_en: "Models collective emotion under competing stabilizing mainstream media and amplifying user-generated feedback, demonstrating analytically and empirically that rising engagement intensity precedes abrupt polarization tipping points.",
+      takeaway_zh: "构建主流媒体稳态反馈与用户生成内容放大反馈竞争下的集体情绪相变模型，从理论、多智能体仿真与社交媒体实证揭示参与强度上升是极化突变的早期预警信号。",
       thumb: "./assets/thumbs/thumb_collective_emotion.png",
       primaryUrl: "http://www.sciencedirect.com/science/article/pii/S0960077926004443",
       links: [
-        { label_en: "ScienceDirect", label_zh: "期刊页面", url: "http://www.sciencedirect.com/science/article/pii/S0960077926004443" },
-        { label_en: "RePEc / Metadata", label_zh: "文献索引", url: "https://ideas.repec.org/a/eee/chsofr/v208y2026ip3s0960077926004443.html" }
+        { label_en: "ScienceDirect", label_zh: "期刊全文", url: "http://www.sciencedirect.com/science/article/pii/S0960077926004443" },
+        { label_en: "RePEc Index", label_zh: "文献索引", url: "https://ideas.repec.org/a/eee/chsofr/v208y2026ip3s0960077926004443.html" }
       ],
       bibtex: "@article{wu2026competing,\n  title   = {Competing feedback channels drive phase transitions in collective emotion},\n  author  = {Wu, Jinlin and Liu, Zhihang},\n  journal = {Chaos, Solitons \\& Fractals},\n  volume  = {208},\n  pages   = {118303},\n  year    = {2026},\n  doi     = {10.1016/j.chaos.2026.118303}\n}"
     },
     {
-      id: "tripdist2026",
-      type: "preprint",
-      selected: true,
-      venue_en: "arXiv Preprint · arXiv:2612.12361 (Dec 2026)",
-      venue_zh: "arXiv 预印本 · arXiv:2612.12361 (2026.12)",
-      badge_en: "Co-First Author (†)",
-      badge_zh: "共同第一作者 (†)",
-      badgeClass: "badge-first",
-      title_en: "A dominant pattern of trip-distance redistribution during urban disaster recovery",
-      title_zh: "A dominant pattern of trip-distance redistribution during urban disaster recovery",
-      authors_html: 'Zhihang Liu†, Mei-Po Kwan*, <span class="me-author">Jinlin Wu†</span>, Winston Yap, Hao Li',
-      takeaway_en: "Shows that aggregate activity counts returning to normal after urban disasters can mask persistent shifts in trip-distance distributions and residential-to-visited socioeconomic context slopes.",
-      takeaway_zh: "揭示城市灾后总体出行量恢复至常态区间时仍可伴随显著的出行距离重分布与居住地—到访地社会经济梯度斜率扁平化，为灾后恢复监测提供可迁移诊断框架。",
-      thumb: "./assets/thumbs/thumb_trip_redistribution.png",
-      primaryUrl: "https://arxiv.org/html/2612.12361",
-      links: [
-        { label_en: "arXiv HTML / Paper", label_zh: "arXiv 全文", url: "https://arxiv.org/html/2612.12361" }
-      ],
-      bibtex: "@article{liu2026tripdistance,\n  title   = {A dominant pattern of trip-distance redistribution during urban disaster recovery},\n  author  = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin and Yap, Winston and Li, Hao},\n  journal = {arXiv preprint arXiv:2612.12361},\n  year    = {2026}\n}"
-    },
-    {
-      id: "synpop2026",
-      type: "preprint",
-      selected: true,
-      venue_en: "arXiv Preprint · arXiv:2608.12768 (Aug 2026)",
-      venue_zh: "arXiv 预印本 · arXiv:2608.12768 (2026.08)",
-      badge_en: "First Author",
-      badge_zh: "第一作者",
-      badgeClass: "badge-first",
-      title_en: "A Generative Framework for the Creation of Multi-Attribute Geographically-Explicit Synthetic Population",
-      title_zh: "A Generative Framework for the Creation of Multi-Attribute Geographically-Explicit Synthetic Population",
-      authors_html: '<span class="me-author">Jinlin Wu</span>, Si Qiao, Yi Liu, Fuzhen Yin, Na Jiang',
-      takeaway_en: "Introduces a generative diffusion framework that reconstructs multi-attribute joint distributions from aggregate census margins while preserving residential and workplace spatial structure beyond IPF baselines.",
-      takeaway_zh: "提出面向地理显式多属性合成人口的生成式扩散框架，在保留居住—就业空间格局的同时显著优于传统迭代比例拟合（IPF）与单步扩散基线。",
-      thumb: "./assets/thumbs/thumb_synpop_diffusion.png",
-      primaryUrl: "https://arxiv.org/pdf/2608.12768",
-      links: [
-        { label_en: "arXiv PDF", label_zh: "arXiv 全文 PDF", url: "https://arxiv.org/pdf/2608.12768" }
-      ],
-      bibtex: "@article{wu2026synpop,\n  title   = {A Generative Framework for the Creation of Multi-Attribute Geographically-Explicit Synthetic Population},\n  author  = {Wu, Jinlin and Qiao, Si and Liu, Yi and Yin, Fuzhen and Jiang, Na},\n  journal = {arXiv preprint arXiv:2608.12768},\n  year    = {2026}\n}"
-    },
-    {
       id: "qspatial2026",
-      type: "journal",
-      selected: true,
-      venue_en: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (Nov 2026)",
-      venue_zh: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (2026.11)",
+      type: "conference",
+      venue_en: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (2026)",
+      venue_zh: "ACM SIGSPATIAL Q-Spatial '26 · pp. 16–20 (2026)",
       badge_en: "ACM Conference",
-      badge_zh: "ACM SIGSPATIAL 专刊",
+      badge_zh: "ACM 会议论文",
       badgeClass: "badge-interactive",
       title_en: "Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data",
       title_zh: "Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data",
@@ -127,19 +61,17 @@
       thumb: "./assets/thumbs/thumb_qspatial_qrq.png",
       primaryUrl: "https://doi.org/10.1145/3849728.3849843",
       links: [
-        { label_en: "DOI (ACM)", label_zh: "ACM 全文 (DOI)", url: "https://doi.org/10.1145/3849728.3849843" },
-        { label_en: "arXiv", label_zh: "arXiv 预印本", url: "https://arxiv.org/abs/2609.29612" }
+        { label_en: "DOI (ACM)", label_zh: "ACM 全文 (DOI)", url: "https://doi.org/10.1145/3849728.3849843" }
       ],
       bibtex: "@inproceedings{li2026quantum,\n  title     = {Towards Quantum Range Query for Spatial-Temporal-Semantic Trajectory Data},\n  author    = {Li, Hao and Liu, Zhihang and Zou, Liwei and Wu, Jinlin and Zhao, Wufan},\n  booktitle = {Proceedings of the 2nd ACM SIGSPATIAL International Workshop on Quantum Computing and Quantum-Inspired Technologies for Spatial Data Systems (Q-Spatial '26)},\n  pages     = {16--20},\n  year      = {2026},\n  doi       = {10.1145/3849728.3849843}\n}"
     },
     {
       id: "hssc2024",
       type: "journal",
-      selected: true,
       venue_en: "Humanities and Social Sciences Communications (Nature Portfolio) · 11, 1104 (2024)",
       venue_zh: "Humanities and Social Sciences Communications (Nature 子刊) · 11, 1104 (2024)",
-      badge_en: "Interactive Companion",
-      badge_zh: "含交互叙事网页",
+      badge_en: "Journal + Interactive Web",
+      badge_zh: "Nature 子刊 · 含交互系统",
       badgeClass: "badge-interactive",
       title_en: "Shifting sentiments: Analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data",
       title_zh: "Shifting sentiments: Analyzing public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo data",
@@ -158,11 +90,10 @@
     {
       id: "scs2024",
       type: "journal",
-      selected: true,
       venue_en: "Sustainable Cities and Society · Vol. 101, 105096 (2024)",
       venue_zh: "Sustainable Cities and Society · Vol. 101, 105096 (2024)",
-      badge_en: "Interactive OD System",
-      badge_zh: "含多模式 OD 交互系统",
+      badge_en: "Journal + Interactive OD",
+      badge_zh: "期刊论文 · 含交互地图",
       badgeClass: "badge-interactive",
       title_en: "Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale",
       title_zh: "Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale",
@@ -179,31 +110,8 @@
       bibtex: "@article{liu2024efficiency,\n  title   = {Efficiency and equality of the multimodal travel between public transit and bike-sharing accounting for multiscale},\n  author  = {Liu, Zhihang and Fang, Chenyu and Li, Hao and Wu, Jinlin and Zhou, Lin and Werner, Martin},\n  journal = {Sustainable Cities and Society},\n  volume  = {101},\n  pages   = {105096},\n  year    = {2024},\n  doi     = {10.1016/j.scs.2023.105096}\n}"
     },
     {
-      id: "scalerev2026",
-      type: "preprint",
-      selected: false,
-      venue_en: "Working Paper · Dec 2026",
-      venue_zh: "工作论文 · 2026.12",
-      badge_en: "UGCoP & Scale",
-      badge_zh: "尺度效应与量子检索",
-      badgeClass: "badge-interactive",
-      title_en: "Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries",
-      title_zh: "Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries",
-      authors_html: 'Zhihang Liu, Mei-Po Kwan, <span class="me-author">Jinlin Wu</span>, Hao Li*',
-      takeaway_en: "Examines spatiotemporal scale sensitivity (500 m–5 km, 15 min–6 h) in mobile environmental exposure across Jinan, Zurich, Portici, and Dublin using hybrid quantum range queries.",
-      takeaway_zh: "横跨济南、苏黎世、波蒂奇与都柏林移动感知数据，系统检验 500 m–5 km 与 15 min–6 h 时空尺度下的不确定地理情境问题（UGCoP）。",
-      thumb: "./assets/images/taxi_pm.png",
-      primaryUrl: "https://zhihangliu.cn/papers/scale-reversal/scale-reversal-working-paper-2026.pdf",
-      links: [
-        { label_en: "Working Paper PDF", label_zh: "工作论文 PDF", url: "https://zhihangliu.cn/papers/scale-reversal/scale-reversal-working-paper-2026.pdf" },
-        { label_en: "Jinan PM2.5 Map ↗", label_zh: "济南轨迹与 PM2.5 可视化 ↗", url: "./projects/taxi_pm25/index.html", interactive: true }
-      ],
-      bibtex: "@unpublished{liu2026scalereversal,\n  title  = {Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries},\n  author = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin and Li, Hao},\n  note   = {Working Paper, December 2026},\n  year   = {2026}\n}"
-    },
-    {
       id: "sigspatial2024",
-      type: "journal",
-      selected: false,
+      type: "conference",
       venue_en: "ACM SIGSPATIAL '24 · pp. 729–732 (2024)",
       venue_zh: "ACM SIGSPATIAL '24 · pp. 729–732 (2024)",
       badge_en: "ACM SIGSPATIAL",
@@ -214,20 +122,19 @@
       authors_html: 'Zhihang Liu, Mei-Po Kwan, <span class="me-author">Jinlin Wu</span>',
       takeaway_en: "Optimizes urban EV charging infrastructure siting by coupling high-resolution trajectory demand with spatial accessibility constraints.",
       takeaway_zh: "结合高分辨率城市轨迹需求与空间可达性约束，优化城市电动汽车充电基础设施选址布局。",
-      thumb: "./assets/images/track.png",
+      thumb: "./assets/thumbs/thumb_ev_sigspatial24.png",
       primaryUrl: "https://dblp.org/rec/conf/gis/LiuKW24",
       links: [
-        { label_en: "DBLP / DOI: 10.1145/3678717.3700826", label_zh: "DBLP 文献记录", url: "https://dblp.org/rec/conf/gis/LiuKW24" }
+        { label_en: "DBLP / ACM Record", label_zh: "DBLP / ACM 记录", url: "https://dblp.org/rec/conf/gis/LiuKW24" }
       ],
       bibtex: "@inproceedings{liu2024optimal,\n  title     = {Optimal Location of Electric Vehicle Charging Stations Using Geospatial Big Data},\n  author    = {Liu, Zhihang and Kwan, Mei-Po and Wu, Jinlin},\n  booktitle = {Proceedings of the 32nd ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL '24)},\n  pages     = {729--732},\n  year      = {2024},\n  doi       = {10.1145/3678717.3700826}\n}"
     },
     {
       id: "isprs2023",
-      type: "journal",
-      selected: false,
+      type: "conference",
       venue_en: "ISPRS Archives · XLVIII-1/W2-2023, 361–368 (2023)",
       venue_zh: "ISPRS Archives · XLVIII-1/W2-2023, 361–368 (2023)",
-      badge_en: "Oral Talk (Cairo)",
+      badge_en: "Oral Presentation",
       badge_zh: "ISPRS 口头报告",
       badgeClass: "badge-interactive",
       title_en: "Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks",
@@ -235,27 +142,51 @@
       authors_html: 'Zhihang Liu, <span class="me-author">Jinlin Wu</span>, Hao Li, Martin Werner',
       takeaway_en: "Quantifies urban economic recovery dynamics under pandemic shocks using multilayer spatial interaction networks.",
       takeaway_zh: "利用多层空间交互复杂网络刻画疫情冲击下的城市经济韧性与时空恢复动力学。",
-      thumb: "./projects/zibo_digital/assets/images/zibo_digital.png",
+      thumb: "./assets/thumbs/thumb_multilayer_resilience23.png",
       primaryUrl: "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/",
       links: [
         { label_en: "Paper (ISPRS)", label_zh: "论文全文", url: "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/" },
-        { label_en: "Oral Presentation ↗", label_zh: "开罗大会报告详情 ↗", url: "./presentations/ISPRS.html", interactive: true }
+        { label_en: "Cairo Oral Talk ↗", label_zh: "开罗大会口头报告 ↗", url: "./presentations/ISPRS.html", interactive: true }
       ],
       bibtex: "@article{liu2023spatiotemporal,\n  title   = {Spatio-Temporal Analysis of Urban Economic Resilience during COVID-19 with Multilayer Complex Networks},\n  author  = {Liu, Zhihang and Wu, Jinlin and Li, Hao and Werner, Martin},\n  journal = {ISPRS Archives},\n  volume  = {XLVIII-1/W2-2023},\n  pages   = {361--368},\n  year    = {2023}\n}"
     }
   ];
 
+  // Double-blind-safe Under Review entries (can be populated with full titles anytime)
+  const UNDER_REVIEW = [
+    {
+      journal: "Health Communication",
+      status_en: "Under Peer Review",
+      status_zh: "同行评审中 (Under Review)",
+      desc_en: "Computational health communication, emotional dynamics & public risk perception.",
+      desc_zh: "计算健康传播、情绪动力学与公共健康风险感知研究。"
+    },
+    {
+      journal: "Cities",
+      status_en: "Under Peer Review",
+      status_zh: "同行评审中 (Under Review)",
+      desc_en: "Urban governance, spatial inequality & data-driven metropolitan dynamics.",
+      desc_zh: "城市治理、空间不平等与数据驱动的城市复杂系统演化。"
+    },
+    {
+      journal: "Landscape and Urban Planning",
+      status_en: "Under Peer Review",
+      status_zh: "同行评审中 (Under Review)",
+      desc_en: "Urban built environment, human-centric spatial perception & environmental planning.",
+      desc_zh: "城市建成环境、人本空间感知与可持续景观城市规划。"
+    }
+  ];
+
   let currentLang = "en";
-  let currentFilter = "selected";
+  let currentFilter = "all";
 
   function renderPublications() {
     const host = document.getElementById("pub-list-host");
     if (!host) return;
 
     const list = PUBLICATIONS.filter((p) => {
-      if (currentFilter === "selected") return p.selected;
       if (currentFilter === "journal") return p.type === "journal";
-      if (currentFilter === "preprint") return p.type === "preprint";
+      if (currentFilter === "conference") return p.type === "conference";
       return true;
     });
 
@@ -301,6 +232,18 @@
         </article>`;
       })
       .join("");
+
+    const urHost = document.getElementById("under-review-host");
+    if (urHost) {
+      urHost.innerHTML = UNDER_REVIEW.map(
+        (u) => `
+        <div class="ur-card">
+          <span class="ur-status">${currentLang === "zh" ? u.status_zh : u.status_en}</span>
+          <span class="ur-journal">${u.journal}</span>
+          <p class="ur-domain">${currentLang === "zh" ? u.desc_zh : u.desc_en}</p>
+        </div>`
+      ).join("");
+    }
 
     host.querySelectorAll(".js-bib-toggle").forEach((btn) => {
       btn.addEventListener("click", () => {

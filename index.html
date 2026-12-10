@@ -1,1332 +1,348 @@
 <!DOCTYPE html>
-<!-- saved from url=(0022)https://zhihangliu.cn/ -->
-<html lang="en-us">
-
+<html lang="en">
 <head>
-    <script src="./assets/js/echarts.js"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.2/css/academicons.min.css"
-        integrity="sha512-KlJCpRsLf+KKu2VQa5vmRuClRFjxc5lXO03ixZt82HZUk41+1I0bD8KBSA0fY290ayMfWYI9udIqeOWSu1/uZg=="
-        crossorigin="anonymous" media="all" onload="this.media=&quot;all&quot;">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta http-equiv="x-ua-compatible" content="IE=edge">
-    <meta name="generator" content="Wowchemy 5.4.0 for Hugo">
-    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-    <link rel="preload" as="style" href="./assets/css/css2">
-    <link rel="stylesheet" href="./assets/css/css2" media="all" onload="this.media='all';">
-    <meta name="author" content="Jinlin Wu">
-    <meta name="description"
-        content="Computational Social Science | Complex Networks | Health&Political Communication| Neaural Science">
-    <link rel="alternate" hreflang="zh" href="https://wujlin.github.io/">
-    <link rel="alternate" hreflang="en-us" href="https://wujlin.github.io/">
-    <meta name="theme-color" content="#1565c0">
-    <link rel="stylesheet" href="assets/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css">
-    <!-- <link rel=“stylesheet” href=“https://use.fontawesome.com/releases/v5.15.4/css/all.css” media="all" onload="this.media='all';"> -->
-    <link rel="stylesheet" href="assets/css/academicons.min.css"
-        integrity="sha512-W0xM4mr6dEP9nREo7Z9z+9X70wytKvMGeDsj7ps2+xg5QPrEBXC8tAW1IFnzjR6eoJ90JmCnFzerQJTLzIEHjA=="
-        crossorigin="anonymous" media="all" onload="this.media='all';">
-    <link rel="stylesheet" href="assets/css/github.min.css" crossorigin="anonymous" title="hl-light" media="all"
-        onload="this.media='all';">
-    <link rel="stylesheet" href="assets/css/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print"
-        onload="this.media='all';" disabled="">
-    <link rel="stylesheet" href="assets/css/wowchemy.d3fbabf3e02f0a40f84592dd992c35ca.css">
-    <script src="assets/js/netlify-identity-widget.js"></script>
-    <link rel="alternate" href="https://wujlin.github.io/index.xml" type="application/rss+xml" title="Jinlin Wu |  巫金林">
-    <link rel="manifest" href="assets/utils/manifest.webmanifest">
-    <link rel="icon" type="image/png"
-        href="https://wujlin.github.io/media/icon_hude87737ed686da82c0bf20138d66a788_154349_32x32_fill_lanczos_center_3.png">
-    <link rel="apple-touch-icon" type="image/png"
-        href="https://wujlin.github.io/media/icon_hude87737ed686da82c0bf20138d66a788_154349_180x180_fill_lanczos_center_3.png">
-    <link rel="canonical" href="https://wujlin.github.io/">
-    <meta property="twitter:card" content="summary">
-    <meta property="twitter:site" content="@wowchemy">
-    <meta property="twitter:creator" content="@wowchemy">
-    <meta property="og:site_name" content="Jinlin Wu |  巫金林">
-    <meta property="og:url" content="https://wujlin.github.io/">
-    <meta property="og:title" content="Jinlin Wu |  巫金林">
-    <meta property="og:description"
-        content="Computational Social Science | Complex Networks | Health&Political Communication| Neaural Science">
-    <meta property="og:image"
-        content="https://wujlin.github.io/media/icon_hude87737ed686da82c0bf20138d66a788_154349_512x512_fill_lanczos_center_3.png">
-    <meta property="twitter:image"
-        content="https://wujlin.github.io/media/icon_hude87737ed686da82c0bf20138d66a788_154349_512x512_fill_lanczos_center_3.png">
-    <meta property="og:locale" content="en-us">
-    <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "WebSite", "potentialAction": { "@type": "SearchAction", "target": "https://wujlin.github.io?q={search_term_string}", "query-input": "required name=search_term_string" }, "url": "https://wujlin.github.io" }
-    </script>
-    <title>Jinlin Wu | 巫金林</title>
-    <style type="text/css">
-        .medium-zoom-overlay {
-            position: fixed;
-            top: 0;
-            right: 0;
-            bottom: 0;
-            left: 0;
-            opacity: 0;
-            transition: opacity .3s;
-            will-change: opacity
-        }
-
-        .medium-zoom--opened .medium-zoom-overlay {
-            cursor: pointer;
-            cursor: zoom-out;
-            opacity: 1
-        }
-
-        .medium-zoom-image {
-            cursor: pointer;
-            cursor: zoom-in;
-            transition: transform .3s cubic-bezier(.2, 0, .2, 1) !important
-        }
-
-        .medium-zoom-image--hidden {
-            visibility: hidden
-        }
-
-        .medium-zoom-image--opened {
-            position: relative;
-            cursor: pointer;
-            cursor: zoom-out;
-            will-change: transform
-        }
-
-        li {
-            font-size: 1rem;
-        }
-
-        .author-highlighted {
-            font-weight: bold;
-            color: #007bff;
-            /* 或您选择的任何颜色 */
-        }
-
-        .avatar {
-            width: 270px;
-            height: 270px;
-            margin: 0 auto;
-            object-fit: cover;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jinlin Wu (巫金林) | Urban Governance &amp; Design · HKUST(GZ)</title>
+  <meta name="author" content="Jinlin Wu" />
+  <meta name="description" content="Jinlin Wu (巫金林) — Ph.D. Student in Urban Governance and Design at HKUST (Guangzhou). Researching human mobility physics, geospatial AI, urban disaster resilience, and collective social dynamics." />
+  <link rel="canonical" href="https://wujlin.github.io/" />
+  <link rel="stylesheet" href="./assets/css/pi_academic.css" />
 </head>
+<body id="top">
 
-<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main" class="page-wrapper">
-    <script src="assets/js/wowchemy-init.min.ced4c4e0190cf57ce42494e355f2bdf6.js"></script>
-    <aside class="search-modal" id="search">
-        <div class="container">
-            <section class="search-header">
-                <div class="row no-gutters justify-content-between mb-3">
-                    <div class="col-6">
-                        <h1>Search</h1>
-                    </div>
-                    <div class="col-6 col-search-close">
-                        <a class="js-search" href="https://wujlin.github.io/#" aria-label="Close"><i
-                                class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-                <div id="search-box">
-                    <input name="q" id="search-query" placeholder="Search..." autocapitalize="off" autocomplete="off"
-                        autocorrect="off" spellcheck="false" type="search" class="form-control" aria-label="Search...">
-                </div>
-            </section>
-            <section class="section-search-results">
-                <div id="search-hits">
-                </div>
-            </section>
-        </div>
-    </aside>
-    <div class="page-header">
-        <header class="header--fixed">
-            <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
-                <div class="container-xl">
-                    <div class="d-none d-lg-inline-flex">
-                        <a class="navbar-brand" href="https://wujlin.github.io/">Jinlin Wu | 巫金林</a>
-                    </div>
-                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-content"
-                        aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
-                        <span><i class="fas fa-bars"></i></span>
-                    </button>
-                    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
-                        <a class="navbar-brand" href="https://wujlin.github.io/">Jinlin Wu | 巫金林</a>
-                    </div>
-                    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
-                        <ul class="navbar-nav d-md-inline-flex">
-                            <li class="nav-item">
-                                <a class="nav-link active" href="https://wujlin.github.io/#about"
-                                    data-target="#about"><span>Home</span></a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://wujlin.github.io/#posts"
-                                    data-target="#posts"><span>Posts</span></a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://wujlin.github.io/#projects"
-                                    data-target="#projects"><span>Projects</span></a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://wujlin.github.io/#Publications"
-                                    data-target="#Publications"><span>Publications</span></a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://wujlin.github.io/#Presentions"
-                                    data-target="#Presentions"><span>Presentions</span></a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://wujlin.github.io/#contact"
-                                    data-target="#contact"><span>Contact</span></a>
-                            </li>
-                        </ul>
-                    </div>
-                    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
-                        <li class="nav-item">
-                            <a class="nav-link js-search" href="https://wujlin.github.io/#" aria-label="Search"><i
-                                    class="fas fa-search" aria-hidden="true"></i></a>
-                        </li>
-                        <li class="nav-item dropdown theme-dropdown">
-                            <a href="https://wujlin.github.io/#" class="nav-link" data-toggle="dropdown"
-                                aria-haspopup="true" aria-label="Display preferences">
-                                <i class="fas fa-moon" aria-hidden="true"></i>
-                            </a>
-                            <div class="dropdown-menu">
-                                <a href="https://wujlin.github.io/#" class="dropdown-item js-set-theme-light">
-                                    <span>Light</span>
-                                </a>
-                                <a href="https://wujlin.github.io/#" class="dropdown-item js-set-theme-dark">
-                                    <span>Dark</span>
-                                </a>
-                                <a href="https://wujlin.github.io/#"
-                                    class="dropdown-item js-set-theme-auto dropdown-item-active">
-                                    <span>Automatic</span>
-                                </a>
-                            </div>
-                        </li>
-                        <li class="nav-item dropdown i18n-dropdown">
-                            <a href="https://wujlin.github.io/#" class="nav-link" data-toggle="dropdown"
-                                aria-haspopup="true" aria-label="Languages">
-                                <i class="fas fa-globe mr-1" aria-hidden="true"></i></a>
-                            <div class="dropdown-menu">
-                                <div class="dropdown-item dropdown-item-active">
-                                    <span>English</span>
-                                </div>
-                                <a class="dropdown-item" href="https://wujlin.github.io/zh/" data-target="/zh/">
-                                    <span>中文 (简体)</span>
-                                </a>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-        </header>
+  <!-- Sticky Minimalist Scholar-PI Header -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-en">Jinlin Wu</span>
+        <span class="brand-zh">巫金林</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-en="About" data-zh="简介">About</a>
+        <a href="#research" class="hide-mobile" data-en="Research" data-zh="研究方向">Research</a>
+        <a href="#publications" data-en="Publications" data-zh="代表论文">Publications</a>
+        <a href="#interactive" data-en="Interactive Systems" data-zh="交互可视化">Interactive Systems</a>
+        <a href="#notes" class="hide-mobile" data-en="Notes &amp; CV" data-zh="札记与履历">Notes &amp; CV</a>
+        <button type="button" class="lang-btn" id="btn-lang-switch" aria-label="Switch language">中文</button>
+      </nav>
     </div>
-    <div class="page-body">
-        <span class="js-widget-page d-none"></span>
-        <section id="about" class="home-section wg-about">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-12 col-lg-4">
-                        <div id="profile">
-                            <img class="avatar avatar-circle" width="370" height="370"
-                                src="./assets/images/self_image_smaller_.png" alt="Jinlin Wu">
-                            <div class="portrait-title">
-                                <h2>Jinlin Wu</h2>
-                                <h3>Computational Social Science | Complex Networks | Health&Political Communication|
-                                    Neaural Science</h3>
-                                <h3>
-                                    <a href="https://english.pku.edu.cn/" target="_blank" rel="noopener">
-                                        <span>
-                                            <a href="https://www.sysu.edu.cn/sysuen/">SYSU</a>
-                                            | <a href="https://en.lzu.edu.cn/">LZU</a> |
-                                            <!-- <a href="http://english.igsnrr.cas.cn/">CAS</a> |
-                                            <a href='https://www.tum.de/'>TUM</a> | -->
-                                            <a href='https://www.cuhk.edu.hk/english/index.html'>CUHK</a> </span>
-                                    </a>
-                                </h3>
-                            </div>
-                            <ul class="network-icon" aria-hidden="true">
-                                <li>
-                                    <a href="https://github.com/wujlin" target="_blank" rel="noopener"
-                                        aria-label="github">
-                                        <i class="fab fa-github big-icon"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="./assets/resume/CV_Wujlin_new.pdf" target="_blank" rel="noopener"
-                                        aria-label="cv">
-                                        <i class="ai ai-cv big-icon"></i>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <h1>Biography</h1>
-                        <div class="article-style">
-                            <p>I am currently a master's student at Lanzhou university with a keen focus on
-                                Computational Social Science, Health&Political Communication, Neaural Science and
-                                Complex Networks. From June 2024 to September 2024, I have promoted my research at the
-                                <a href="http://www.iseis.cuhk.edu.hk/en/" target="_blank" rel="noopener">Institute
-                                    of Space and Earth Information Science</a> at The Chinese University of Hong Kong,
-                                supervised by <a href="http://www.meipokwan.org/" target="_blank"
-                                    rel="noopener">Professor
-                                    Mei-Po Kwan</a>.
-                            </p>
-                            <p>Since 2020, I have been working as a part-time research assistant at the <a
-                                    href="https://smd.sjtu.edu.cn/english.php/" target="_blank" rel="noopener">The
-                                    School of
-                                    Media and Communication (SMC), Shanghai Jiao Tong University</a>,
-                                under the leadership of <a href="https://www.researchgate.net/profile/Xueqing-Li-5"
-                                    target="_blank" rel="noopener">Professor Xueqing Li</a>, focusing on intimate
-                                relationships, computer-mediated communication, and political communication in the
-                                context of social media.</p>
-                            <p>My aspiration is to integrate cutting-edge artificial intelligence algorithms into my
-                                social science research, with a particular interest in large language models(LLM) and
-                                network analysis. My
-                                academic vision revolves around constructing a research framework based on the
-                                principles of spatiotemporal dynamics, causal inference, and nearual science, aiming for
-                                a deeper
-                                understanding of communication system dynamics.</p>
-                            <p>You can reach me via academic email: <a
-                                    href="mailto:220220941091@lzu.edu.cn">220220941091@lzu.edu.cn</a> or my gmail: <a
-                                    href="mailto:wujlin5@gmail.com">wujlin5@gmail.com</a></p>
-                            <p>
-                                <i class="fas fa-download pr-1 fa-fw"></i> Download my <a
-                                    href="./assets/resume/CV_Wujlin_new.pdf" target="_blank">resumé</a>.
-                            </p>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-5">
-                                <div class="section-subheading">Interests</div>
-                                <ul class="ul-interests mb-0">
-                                    <li>Computational Social Science</li>
-                                    <li>Complex Networks</li>
-                                    <li>Health&Political Communication</li>
-                                    <li>Neaural Science</li>
-                                </ul>
-                            </div>
-                            <div class="col-md-7">
-                                <div class="section-subheading">Education</div>
-                                <ul class="ul-edu fa-ul mb-0">
-                                    <li>
-                                        <i class="fa-li fas fa-graduation-cap"></i>
-                                        <div class="description">
-                                            <p class="course">MSc in Jounalism and Communication (Research in
-                                                health&political communication), 2025
-                                            </p>
-                                            <p class="institution">Lanzhou University</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <i class="fa-li fas fa-graduation-cap"></i>
-                                        <div class="description">
-                                            <p class="course">BA in Public Administration (Research in Computational
-                                                Social Science and Political Sociology), 2021</p>
-                                            <p class="institution">Sun Yat-Sen University</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="skills" class="home-section wg-featurette">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row featurette">
-                    <div class="col-md-12 section-heading">
-                        <h1>Skills</h1>
-                    </div>
-                </div>
-            </div>
-        </section>
+  </header>
 
-        <section>
-            <div class="home-section-bg"> </div>
-            <div class="container" style="display: flex; justify-content: center; align-items: center;">
-                <div class="row resourse">
-                    <div class="juzhong">
-                        <div id="skill_network" style="width: 1600px;height: 500px;border: 0 solid;"></div>
-                        <script type="text/javascript">
-                            // 初始化图表时设置style
-                            var myChart = echarts.init(document.getElementById('skill_network'));
-                            // 指定图表的配置项和数据
-                            var skill_network = {
-                                "categories": [
-                                    {
-                                        "name": "Computer",
-                                        "base": "Computer"
-                                    },
-                                    {
-                                        "name": "Research Methods",
-                                        "base": "Research Methods"
-                                    }
-                                ],
-                                "nodes": [
-                                    {
-                                        "name": "Computer",
-                                        "value": 15,
-                                        "color": "#EE6666",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Research Methods",
-                                        "value": 15,
-                                        "color": "#EE6666",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Data Analysis",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Graphics",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Modeling and Simulation",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Python",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "TensorFlow",
-                                        "value": 5,
-                                        "color": "#0378A6",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Pytorch",
-                                        "value": 5,
-                                        "color": "#0378A6",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "R",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "JavaScript",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "HTML",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Julia",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "ArcGIS",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "NetLogo",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "GEE",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 0
-                                    },
-                                    {
-                                        "name": "Machine Learning",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Deep Learning",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Complex Networks",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Spatial Algorithms",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Web Spider & Geospatial Web Data Visualization",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    },
-                                    {
-                                        "name": "Advanced Statistics",
-                                        "value": 10,
-                                        "color": "#FAC858",
-                                        "category": 1
-                                    }
-                                ],
-                                "links": [
-                                    {
-                                        "source": "Data Analysis",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "Graphics",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "Modeling and Simulation",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "Python",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "TensorFlow",
-                                        "target": "Python"
-                                    },
-                                    {
-                                        "source": "Pytorch",
-                                        "target": "Python"
-                                    },
-                                    {
-                                        "source": "R",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "JavaScript",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "HTML",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "Julia",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "ArcGIS",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "NetLogo",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "GEE",
-                                        "target": "Computer"
-                                    },
-                                    {
-                                        "source": "Machine Learning",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Deep Learning",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Complex Networks",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Spatial Algorithms",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Web Spider & Geospatial Web Data Visualization",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Advanced Statistics",
-                                        "target": "Research Methods"
-                                    },
-                                    {
-                                        "source": "Computer",
-                                        "target": "Research Methods"
-                                    }
-                                ]
-                            }
-                                ;
+  <main class="container">
+    <!-- Above-the-Fold Hero + Live News -->
+    <section id="about" class="hero-section">
+      <div class="hero-grid">
+        <!-- Portrait & Academic Identity Column -->
+        <aside class="profile-col">
+          <div class="portrait-frame">
+            <!-- HD PHOTO SLOT: Replace ./assets/images/self_image.png with ./assets/images/portrait_hd.jpg anytime -->
+            <img class="portrait-img" src="./assets/images/self_image.png" alt="Jinlin Wu (巫金林)" width="168" height="168" />
+          </div>
+          <h1 class="profile-name">Jinlin Wu</h1>
+          <p class="profile-name-zh">巫金林</p>
+          <p class="profile-role" data-en="Ph.D. Student" data-zh="博士研究生 (Ph.D. Student)">Ph.D. Student</p>
+          <p class="profile-affil"
+             data-en="Thrust of Urban Governance &amp; Design (UGOD)<br/>Society Hub, HKUST (Guangzhou)"
+             data-zh="香港科技大学（广州）社会枢纽<br/>城市治理与设计学域 (UGOD)">
+            Thrust of Urban Governance &amp; Design (UGOD)<br/>Society Hub, HKUST (Guangzhou)
+          </p>
+          <ul class="profile-links">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <a href="mailto:jwu923@connect.hkust-gz.edu.cn">jwu923@connect.hkust-gz.edu.cn</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <a href="https://scholar.google.com/citations?user=egJOyA0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+              <span class="orcid-mono">ORCID: 0009-0009-3279-5374</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <a href="https://github.com/wujlin" target="_blank" rel="noopener">GitHub (@wujlin)</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <a href="./assets/resume/CV_Wujlin_new.pdf" target="_blank" rel="noopener" data-en="Curriculum Vitae (PDF)" data-zh="学术简历 CV (PDF)">Curriculum Vitae (PDF)</a>
+            </li>
+          </ul>
+        </aside>
 
-                            var option = {
-                                // legend: {
-                                //   data: ['Computer', 'Research Methods']
-                                // },
-                                series: [
-                                    {
-                                        type: 'graph',
-                                        zoom: 5,
-                                        layout: 'force',
-                                        animation: true,
-                                        animationDuration: 1000,
-                                        // animationDuration: function (idx) {
-                                        //   // 越往后的数据时长越大
-                                        //   return idx * 100;
-                                        // },
-                                        // animationDelay: function (idx) {
-                                        //   // 越往后的数据延迟越大
-                                        //   return idx * 100;
-                                        // },
-                                        // animationDelayUpdate: function (idx) {
-                                        //   // 越往后的数据延迟越大
-                                        //   return idx * 100;
-                                        // },
-                                        label: {
-                                            show: true,
-                                            position: 'right',
-                                            formatter: '{b}'
-                                        },
-                                        labelLayout: {
-                                            hideOverlap: true
-                                        },
-                                        draggable: true,
-                                        data: skill_network.nodes.map(function (node) {
-                                            return {
-                                                name: node.name,
-                                                symbolSize: node.value,
-                                                itemStyle: {
-                                                    color: node.color,
-                                                },
-                                            };
-                                        }),
-                                        categories: skill_network.categories,
-                                        force: {
-                                            edgeLength: 5,
-                                            repulsion: 20,
-                                            gravity: 0.2
-                                        },
-                                        edges: skill_network.links.map(function (edge) {
-                                            return {
-                                                source: edge.source,
-                                                target: edge.target
-                                            };
-                                        }),
-                                        emphasis: {
-                                            focus: 'adjacency',
-                                            label: {
-                                                position: 'right',
-                                                show: true
-                                            }
-                                        },
-                                        roam: true,
-                                    }
-                                ]
-                            };
-                            option && myChart.setOption(option);
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="section-experience" class="home-section wg-experience">
-            <div class="home-section-bg"></div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Experience</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <div class="row experience">
-                            <div class="col-auto text-center flex-column d-none d-sm-flex">
-                                <div class="row h-50">
-                                    <div class="col">&nbsp;</div>
-                                    <div class="col">&nbsp;</div>
-                                </div>
-                                <div class="m-2"><span class="badge badge-pill border exp-fill">&nbsp;</span></div>
-                                <div class="row h-50">
-                                    <div class="col border-right">&nbsp;</div>
-                                    <div class="col">&nbsp;</div>
-                                </div>
-                            </div>
-                            <div class="col py-2">
-                                <div class="card">
-                                    <div class="card-body">
-                                        <div class="d-flex align-content-start">
-                                            <!-- <div class="mr-2 mb-2"><img src="./Academic_files/org-gc.svg" width="56px" height="56px" alt="GenCoin" loading="lazy"></div> -->
-                                            <div>
-                                                <div class="section-subheading card-title exp-title text-muted my-0">
-                                                    Full-time Research Assistant / The Chinese University of Hong Kong
-                                                </div>
-                                                <div class="section-subheading card-title exp-company text-muted my-0">
-                                                    <a href="http://www.iseis.cuhk.edu.hk/en/">Institute of Space and
-                                                        Earth Information Science</a>
-                                                </div>
-                                                <div class="text-muted exp-meta">2024.6-2024.9
-                                                    <span class="middot-divider"></span>
-                                                    <span>HongKong</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="card-text">
-                                            <p>Participation in Project: “Vehicle Detection and Vehicle-kilometrage
-                                                Estimation Based on Remote Sensing Technologies”, Smart Traffic Fund,
-                                                The Government of Hong Kong SAR, No. PSRI/44/2208/PR, 2023 – 2025. (PI:
-                                                Prof. Mei-Po Kwan) </p>
-                                            <p>Research Direction: Deep Learning of Remote Sensing and Modeling of
-                                                Complex Transportation Systems</p>
-                                            <p>Supervisor: Prof. Mei-Po Kwan</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="row experience">
-                            <div class="col-auto text-center flex-column d-none d-sm-flex">
-                                <div class="row h-50">
-                                    <div class="col border-right">&nbsp;</div>
-                                    <div class="col">&nbsp;</div>
-                                </div>
-                                <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
-                                <div class="row h-50">
-                                    <div class="col">&nbsp;</div>
-                                    <div class="col">&nbsp;</div>
-                                </div>
-                            </div>
-                            <div class="col py-2">
-                                <div class="card">
-                                    <div class="card-body">
-                                        <div class="d-flex align-content-start">
-                                            <!-- <div class="mr-2 mb-2"><img src="./Academic_files/org-x.svg" width="56px" height="56px" alt="University X" loading="lazy"></div> -->
-                                            <div>
-                                                <div class="section-subheading card-title exp-title text-muted my-0">
-                                                    Participant / <a
-                                                        href="https://labsti.wixsite.com/bigdata">SPATIOTEMPORAL
-                                                        INNOVATION LAB</a></div>
-                                                <!-- <div class="section-subheading card-title exp-company text-muted my-0">University X</div> -->
-                                                <div class="text-muted exp-meta">2022.6-2024.9
-                                                    <span class="middot-divider"></span>
-                                                    <!-- <span>California</span></div> -->
-                                                </div>
-                                            </div>
-                                            <div class="card-text">
-                                                <p>Research Direction: Spatial Data Analysis; Measurement of Social
-                                                    Equity in Infrastructure</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- <div class="row experience">
-                                <div class="col-auto text-center flex-column d-none d-sm-flex">
-                                    <div class="row h-50">
-                                        <div class="col border-right">&nbsp;</div>
-                                        <div class="col">&nbsp;</div>
-                                    </div>
-                                    <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
-                                    <div class="row h-50">
-                                        <div class="col">&nbsp;</div>
-                                        <div class="col">&nbsp;</div>
-                                    </div>
-                                </div> -->
-                            <div class="row experience">
-                                <div class="col-auto text-center flex-column d-none d-sm-flex">
-                                    <div class="row h-50">
-                                        <div class="col border-right">&nbsp;</div>
-                                        <div class="col">&nbsp;</div>
-                                    </div>
-                                    <div class="m-2"><span class="badge badge-pill border">&nbsp;</span></div>
-                                    <div class="row h-50">
-                                        <div class="col">&nbsp;</div>
-                                        <div class="col">&nbsp;</div>
-                                    </div>
-                                </div>
-                                <div class="col py-2">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <div class="d-flex align-content-start">
-                                                <!-- <div class="mr-2 mb-2"><img src="./Academic_files/org-x.svg" width="56px" height="56px" alt="University X" loading="lazy"></div> -->
-                                                <div>
-                                                    <div
-                                                        class="section-subheading card-title exp-title text-muted my-0">
-                                                        Part-time Research Assistant/Shanghai Jiao Tong University(SJTU)
-                                                    </div>
-                                                    <div
-                                                        class="section-subheading card-title exp-company text-muted my-0">
-                                                        <a href="https://smd.sjtu.edu.cn/english.php/">The School of
-                                                            Media and Communication (SMC) </a>
-                                                    </div>
-                                                    <div class="text-muted exp-meta">2022.9- 2023.12
-                                                        <span class="middot-divider"></span>
-                                                        <!-- <span>California</span></div> -->
-                                                    </div>
-                                                </div>
-                                                <div class="card-text">
-                                                    <p>Participation in Project: “In the Process of Political Collective
-                                                        Action in Hong Kong:
-                                                        The Mechanism of Emotional Contagion and Political Logic in
-                                                        Social Media”,
-                                                        Sponsored by: National Social Science Fund Project, Ministry of
-                                                        Education in China. (PI: Prof. Xueqing Li)</p>
-                                                    <p>Research Direction: Computer Mediated Communication; Political
-                                                        Communication</p>
-                                                    <!-- <p>Output paper: Exploring Patterns of Rural Development through
-                                                            Collective Behavior-Based AI Simulation</p> -->
-                                                    <p>Supervisor: Prof. Xueqing Li</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-        </section>
+        <!-- Research Statement & Live News Column -->
+        <div class="bio-col">
+          <p class="research-thesis"
+             data-en="Investigating how heterogeneous everyday human routines, spatial scale, and networked feedback govern urban disaster resilience and collective social dynamics."
+             data-zh="探索异质性日常人类移动规律、地理空间尺度效应与网络反馈机制如何共同塑造城市灾害韧性与群体社会动力学。">
+            Investigating how heterogeneous everyday human routines, spatial scale, and networked feedback govern urban disaster resilience and collective social dynamics.
+          </p>
 
-        <section id="posts" class="home-section wg-pages">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Posts</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <div class="media stream-item view-compact">
-                            <div class="media-body">
-                                <div class="section-subheading article-title mb-0 mt-0"><a
-                                        href="https://wujlin.github.io/posts/top_down_model/">Top-down Dynamics Model:
-                                        The
-                                        Master Equation</a></div>
-                                <a href="https://wujlin.github.io/posts/top_down_model/" class="summary-link">
-                                    <div class="article-style">We primarily discuss employing the master equation to
-                                        illustrate the dynamics of spread over networks.</div>
-                                </a>
-                                <div class="stream-meta article-metadata">
-                                    <div class="article-metadata">
-                                        <div><span class="author-highlighted">Jinlin Wu</span></div><span
-                                            class="article-date">Last updated on
-                                            Oct 1, 2023</span>
-                                        <span class="middot-divider"></span>
-                                        <span class="article-reading-time">6 min read</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="ml-3"><a href="https://wujlin.github.io/posts/top_down_model/"><img
-                                        src="./assets/images/封面图.jpg" height="165" width="250"
-                                        alt="Top-down Dynamics Model: The Master Equation" loading="lazy"></a></div>
-                        </div>
-                        <div class="media stream-item view-compact">
-                            <div class="media-body">
-                                <div class="section-subheading article-title mb-0 mt-0"><a
-                                        href="https://wujlin.github.io/posts/percolation/">Percolation Model on Virus
-                                        Propagation Networks</a></div>
-                                <a href="https://wujlin.github.io/posts/percolation/" class="summary-link">
-                                    <div class="article-style">In this chapter, we continue to update the reading notes
-                                        for "Mathematics of
-                                        Epidemics on Networks." Building upon the previous series, this chapter will
-                                        focus on the percolation model
-                                        on virus propagation networks.</div>
-                                </a>
-                                <div class="stream-meta article-metadata">
-                                    <div class="article-metadata">
-                                        <div><span class="author-highlighted">Jinlin Wu</span></div><span
-                                            class="article-date">Last updated on
-                                            Oct 1, 2023</span>
-                                        <span class="middot-divider"></span>
-                                        <span class="article-reading-time">6 min read</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="ml-3"><a href="https://wujlin.github.io/posts/percolation/"><img
-                                        src="./assets/images/percolation_封面.jpg" height="165" width="250"
-                                        alt="Top-down Dynamics Model: The Master Equation" loading="lazy"></a></div>
-                        </div>
-                        <div class="media stream-item view-compact">
-                            <div class="media-body">
-                                <div class="section-subheading article-title mb-0 mt-0"><a
-                                        href="https://wujlin.github.io/posts/mean_field/">Mean Field Model for
-                                        Homogeneous
-                                        Networks</a></div>
-                                <a href="https://wujlin.github.io/posts/mean_field/" class="summary-link">
-                                    <div class="article-style">This piece serves as a supplement to 'Mean Field Model
-                                        for Homogeneous Networks (Part I)', and will present further details.</div>
-                                </a>
-                                <div class="stream-meta article-metadata">
-                                    <div class="article-metadata">
-                                        <div><span class="author-highlighted">Jinlin Wu</span></div><span
-                                            class="article-date">Last updated on
-                                            Oct 1, 2023</span>
-                                        <span class="middot-divider"></span>
-                                        <span class="article-reading-time">7 min read</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="ml-3"><a href="https://wujlin.github.io/posts/mean_field/"><img
-                                        src="./assets/images/mf_封面图.jpg" height="165" width="250"
-                                        alt="Top-down Dynamics Model: The Master Equation" loading="lazy"></a></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="projects" class="home-section wg-portfolio">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="section-heading col-12 mb-3 text-center">
-                        <h1 class="mb-0">Projects</h1>
-                    </div>
-                    <div class="col-12">
-                        <span class="d-none default-project-filter">*</span>
-                        <div class="project-toolbar">
-                            <div class="project-filters">
-                                <div class="btn-toolbar d-flex justify-content-center">
-                                    <div class="btn-group flex-wrap">
-                                        <a href="https://wujlin.github.io/#" data-filter="*"
-                                            class="btn btn-primary btn-lg active">All</a>
-                                        <a href="https://wujlin.github.io/#" data-filter=".js-id-Deep-Learning"
-                                            class="btn btn-primary btn-lg">Mobility</a>
-                                        <a href="https://wujlin.github.io/#" data-filter=".js-id-Demo"
-                                            class="btn btn-primary btn-lg">Other</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="./projects/FFR_mobility/index.html">Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters</a>
-                                            </div>
-                                            <div class="article-style">Interactive 3D twin-district blackout simulation and empirical explorer across 975,092 tracked resident records in 18 US disasters (10,728 census tracts).</div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/FFR_mobility/index.html"><img
-                                                    src="./projects/FFR_mobility/assets/cover_ffr_mobility.png" height="304"
-                                                    width="540" alt="Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters" loading="lazy"></a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="./projects/sz_trips/index.html">The taxi track in Shenzhen,
-                                                    China.</a>
-                                            </div>
-                                            <div class="article-style">We visualized the taxi tracks and buildings in
-                                                shenzhen.
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/sz_trips/index.html"><img
-                                                    src="./assets/images/track.png" height="304" width="540"
-                                                    alt="Example Project" loading="lazy"></a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="./projects/taxi_pm25/index.html">The relationship between air
-                                                    pollution distribution(Pm2.5) and taxi track in Jinan, China.</a>
-                                            </div>
-                                            <div class="article-style">We visualized the taxi tracks and air pollution
-                                                distribution in Jinan</div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/taxi_pm25/index.html"><img
-                                                    src="./assets/images/taxi_pm.png" height="304" width="540"
-                                                    alt="Example Project" loading="lazy"></a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="./projects/Sharingbike/Morning_bike_sharing.html">Detection of
-                                                    different types of multi-modal travel OD networks in Shenzhen,
-                                                    China.</a>
-                                            </div>
-                                            <div class="article-style">We detected the different types of multi-modal
-                                                travel OD networks in Shenzhen, China.</div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/Sharingbike/Morning_bike_sharing.html"><img
-                                                    src="./assets/images/sharing_bike_morning.png" height="304"
-                                                    width="540" alt="Example Project" loading="lazy"></a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="./projects/Covid_fatigue/index.html">Tale of Two Cities:
-                                                    Exploring Pandemic Fatigue under China's COVID-19 Policies.</a>
-                                            </div>
-                                            <div class="article-style">We illustrate the Covid Fatigue during the
-                                                Covid-19 between Wuhan and Shanghai.</div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/Covid_fatigue/index.html"><img
-                                                    src="./projects/Covid_fatigue/assets/first_page.png" height="304"
-                                                    width="540" alt="Example Project" loading="lazy"></a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="isotope projects-container row js-layout-row"
-                            style="position: relative; height: 0px;">
-                            <div class="col-12 isotope-item js-id-Deep-Learning"
-                                style="position: absolute; left: 0px; top: 0px;">
-                                <div class="col-lg-12 mb-5 view-showcase">
-                                    <div class="row align-items-center">
-                                        <div class="col-12 col-md-6">
-                                            <div class="section-subheading article-title mb-0 mt-0"><a
-                                                    href="../projects/zibo_digital/index.html">The Rise and Fall of
-                                                    Zibo:Exploring Socio-Economic Models</a>
-                                            </div>
-                                            <div class="article-style">We explored and visualized the economic rise
-                                                and decline of a city, earning the Digital Journalism Visualization Award.</div>
-                                        </div>
-                                        <div class="col-12 col-md-6 order-first"><a
-                                                href="./projects/zibo_digital/index.html"><img
-                                                    src="./projects/zibo_digital/assets/images/zibo_digital.png"
-                                                    height="304" width="540" alt="Example Project" loading="lazy"></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-        </section>
-        <!-- <section id="featured" class="home-section wg-featured">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div
-                        class="section-heading text-center col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Featured Publications</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                    </div>
-                </div>
-            </div>
-        </section> -->
-        <section id="Publications" class="home-section wg-pages">
-            <div class="home-section-bg"></div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Publications</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <!-- Peer Reviewed Articles Section -->
-                        <h2 class="section-subheading">Peer Reviewed Articles</h2>
-                        <!-- Article 1 -->
-                        <div class="pub-list-item view-citation" style="margin-bottom:1rem">
-                            <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-                            <span class="article-metadata li-cite-author">Liu, Z., <span
-                                    class="author-highlighted">Jinlin Wu</span>, Connor Y. H. Wu & Xinming
-                                Xia.(2024)</span>
-                            <a href="https://doi.org/10.1057/s41599-024-03592-3">Shifting sentiments: analyzing
-                                public reaction to COVID-19 containment policies in Wuhan and Shanghai through Weibo
-                                data. Humanities and Social Sciences Communications.</a>
-                            <p>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://github.com/Liu-Zhihang/weibosemantic" target="_blank"
-                                    rel="noopener">Code</a>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://wujlin.github.io/projects/COVID-fatiuge/index.html" target="_blank"
-                                    rel="noopener">Project</a>
-                            </p>
-                        </div>
-                        <!-- Article 2 -->
-                        <div class="pub-list-item view-citation" style="margin-bottom:1rem">
-                            <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-                            <span class="article-metadata li-cite-author">Liu,
-                                Z., Fang, C., Li, H., <span class="author-highlighted">Wu, J.</span>, Zhou, L., &
-                                Werner, M. (2023).</span>
-                            <a href="https://doi.org/10.1016/j.scs.2023.105096">Efficiency and equality of the
-                                multimodal travel between public transit and bike-sharing accounting for multiscale.
-                                Sustainable Cities and Society, 105096.</a>
-                            <p>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://github.com/Liu-Zhihang/bike-sharing" target="_blank"
-                                    rel="noopener">Code</a>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://wujlin.github.io/projects/Sharingbike/Morning_bike_sharing.html"
-                                    target="_blank" rel="noopener">Project</a>
-                            </p>
-                        </div>
-                        <!-- Article 3 -->
-                        <div class="pub-list-item view-citation" style="margin-bottom:1rem">
-                            <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-                            <span class="article-metadata li-cite-author">Liu, Z., <span
-                                    class="author-highlighted">Jinlin Wu</span>, H Li, M Werner. (2023).</span>
-                            <a href="https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/361/2023/">Spatio-Temporal
-                                Analysis of Urban
-                                Economic Resilience during COVID-19 with Multilayer Complex Networks. The International
-                                Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences.</a>
-                        </div>
+          <div class="bio-prose">
+            <p data-en="I am a doctoral researcher in the <strong>Thrust of Urban Governance and Design (UGOD)</strong>, Society Hub, at <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>. Previously, I worked as a full-time Research Assistant at the <a href='http://www.iseis.cuhk.edu.hk/en/' target='_blank' rel='noopener'>Institute of Space and Earth Information Science (ISEIS)</a>, <a href='https://www.cuhk.edu.hk/english/index.html' target='_blank' rel='noopener'>The Chinese University of Hong Kong</a>, supervised by <a href='http://www.meipokwan.org/' target='_blank' rel='noopener'>Prof. Mei-Po Kwan</a>, with whom I continue close collaborative research on human mobility, disaster recovery, and trustworthy GeoAI."
+               data-zh="我目前在香港科技大学（广州）社会枢纽<strong>城市治理与设计学域（UGOD）</strong>攻读博士学位。此前，我曾任香港中文大学<a href='http://www.iseis.cuhk.edu.hk/en/' target='_blank' rel='noopener'>太空与地球信息科学研究所（ISEIS）</a>全职研究助理，师从<a href='http://www.meipokwan.org/' target='_blank' rel='noopener'>关美宝教授（Prof. Mei-Po Kwan）</a>，并持续围绕人类移动性物理、灾后城市恢复与可信地理空间智能（GeoAI）开展深度合作。">
+              I am a doctoral researcher in the <strong>Thrust of Urban Governance and Design (UGOD)</strong>, Society Hub, at <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>. Previously, I worked as a full-time Research Assistant at the <a href="http://www.iseis.cuhk.edu.hk/en/" target="_blank" rel="noopener">Institute of Space and Earth Information Science (ISEIS)</a>, <a href="https://www.cuhk.edu.hk/english/index.html" target="_blank" rel="noopener">The Chinese University of Hong Kong</a>, supervised by <a href="http://www.meipokwan.org/" target="_blank" rel="noopener">Prof. Mei-Po Kwan</a>, with whom I continue close collaborative research on human mobility, disaster recovery, and trustworthy GeoAI.
+            </p>
+            <p data-en="My work bridges <strong>statistical physics of urban mobility</strong>, <strong>scale-aware geospatial foundation models &amp; generative synthetic populations</strong>, and <strong>computational social science</strong>—combining large-scale mobile trajectory data, mathematical modeling, and interactive 3D/vector visual analytics to uncover hidden structural inequalities in cities. Prior to HKUST(GZ), I received my M.Sc. from <a href='https://en.lzu.edu.cn/' target='_blank' rel='noopener'>Lanzhou University</a> (2025) and my B.A. in Public Administration from <a href='https://www.sysu.edu.cn/sysuen/' target='_blank' rel='noopener'>Sun Yat-sen University</a> (2021)."
+               data-zh="我的研究致力于贯通<strong>城市移动性统计物理</strong>、<strong>尺度感知的地理空间基础模型与生成式合成人口</strong>以及<strong>计算社会科学</strong>，结合大规模移动轨迹数据、解析动力学建模与交互式三维/矢量可视分析，揭示城市运行与灾害冲击下隐蔽的社会空间不平等。在此之前，我于<a href='https://en.lzu.edu.cn/' target='_blank' rel='noopener'>兰州大学</a>获硕士学位（2025），于<a href='https://www.sysu.edu.cn/sysuen/' target='_blank' rel='noopener'>中山大学</a>获公共管理学士学位（2021）。">
+              My work bridges <strong>statistical physics of urban mobility</strong>, <strong>scale-aware geospatial foundation models &amp; generative synthetic populations</strong>, and <strong>computational social science</strong>—combining large-scale mobile trajectory data, mathematical modeling, and interactive 3D/vector visual analytics to uncover hidden structural inequalities in cities. Prior to HKUST(GZ), I received my M.Sc. from <a href="https://en.lzu.edu.cn/" target="_blank" rel="noopener">Lanzhou University</a> (2025) and my B.A. in Public Administration from <a href="https://www.sysu.edu.cn/sysuen/" target="_blank" rel="noopener">Sun Yat-sen University</a> (2021).
+            </p>
+          </div>
 
-
-                        <!-- Working Papers Section -->
-                        <h2 class="section-subheading">Working Papers</h2>
-                        <!-- Paper 1 -->
-                        <div class="pub-list-item view-citation" style="margin-bottom:1rem">
-                            <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-                            <span class="article-metadata li-cite-author">Fear is Polar? A Complex Network Analysis of
-                                Media Fear Appeal and Public Sentiment Transition Related to Long-COVID (First Author,
-                                Submit to PNAS NEXUS, Revision)</span>
-                            <p>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://github.com/wujlin/CSUAG" target="_blank" rel="noopener">Code</a>
-                            </p>
-                        </div>
-
-                        <!-- Paper 4 -->
-                        <div class="pub-list-item view-citation" style="margin-bottom:1rem">
-                            <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-                            <span class="article-metadata li-cite-author">Holistic urban sensing based on remote sensing
-                                and street view images using Vision Transformers (On going)</span>
-                            <p>
-                                <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                    href="https://github.com/Liu-Zhihang/Complex_regional_systems" target="_blank"
-                                    rel="noopener">Code</a>
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
+          <!-- High-Density Recent News Box (Co-visible on Screen 1) -->
+          <div class="news-box" aria-label="Recent News">
+            <div class="news-header">
+              <h2 class="news-title" data-en="Recent News &amp; Highlights" data-zh="近期学术动态 · Recent News">Recent News &amp; Highlights</h2>
             </div>
-        </section>
-
-
-        <section id="Presentions" class="home-section wg-collection">
-            <div class="home-section-bg"></div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Presentions</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <div class="media stream-item view-compact">
-                            <div class="media-body">
-                                <div class="section-subheading article-title mb-0 mt-0"><a
-                                        href="./presentations/ISPRS.html">The ISPRS
-                                        Geospatial Week 2023</a></div><a href="./presentations/ISPRS.html"
-                                    class="summary-link">
-                                    <div class="article-style">Oral Presentation: Spatio-Temporal Analysis of Urban
-                                        Economic Resilience During COVID-19 with Multilayer Complex Networks.
-                                    </div>
-                                </a>
-                                <div class="stream-meta article-metadata">
-                                    <div><span> 06/Sept/2023: 8:30 am - 10:00 am , Cairo, Egypt</span>
-                                        <span class="middot-divider"></span>
-                                        <span>Jinlin Wu</span>
-                                    </div>
-                                </div>
-                                <!-- <div class="btn-links"><a class="btn btn-outline-primary btn-page-header btn-sm"
-                                        href="https://github.com/Liu-Zhihang/Complex_network_resilience">Project</a>
-                                    <a class="btn btn-outline-primary btn-page-header btn-sm"
-                                        href="./presentations/slides/ISPRS.pptx" target="_blank">Slides</a>
-                                </div> -->
-                            </div>
-                            <div class="ml-3"><a href="./presentations/ISPRS.html"><img
-                                        src="./presentations/images/isprs现场图片.jpg" height="150" width="110"
-                                        alt="Example Talk" loading="lazy"></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section id="contact" class="home-section wg-contact">
-            <div class="home-section-bg"></div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Contact</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                        <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp"
-                            style="position: absolute; top: 0px; left: 0px; pointer-events: none;">
-                        </grammarly-extension>
-                        <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp"
-                            style="position: absolute; top: 0px; left: 0px; pointer-events: none;">
-                        </grammarly-extension>
-                        <ul class="fa-ul">
-                            <!-- <li><i class="fa-li fas fa-envelope fa-2x" aria-hidden="true"></i>
-                                <span id="person-email"><a
-                                        href="mailto:test@example.org">zhihangliu@cuhk.edu.hk</a></span>
-                            </li> -->
-                            <li><i class="fa-li fas fa-phone fa-2x" aria-hidden="true"></i>
-                                <span id="person-telephone"><a href="tel:888%20888%2088%2088">+8613367073600</a></span>
-                            </li>
-                            <li><i class="fa-li fas fa-map-marker fa-2x" aria-hidden="true"></i>
-                                <span id="person-address">Address: Room 411, Building 1, Graduate Dormitory, Yuzhong
-                                    Campus, Lanzhou University</span>
-                            </li>
-                            <!-- <li><i class="fa-li fas fa-compass fa-2x" aria-hidden="true"></i>
-                                <span>Enter Building 1 and take the stairs to Office 200 on Floor 2</span>
-                            </li> -->
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- <section id="posts" class="home-section wg-tag-cloud">
-            <div class="home-section-bg">
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div
-                        class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-                        <h1 class="mb-0">Posts</h1>
-                    </div>
-                    <div class="col-12 col-lg-8">
-                    </div>
-                </div>
-            </div>
-        </section> -->
-    </div>
-    <div class="page-footer">
-        <div class="container">
-            <footer class="site-footer">
-                <p class="powered-by copyright-license-text">
-                    © 2024 Me. This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0"
-                        rel="noopener noreferrer" target="_blank">CC BY NC ND 4.0</a>
-                </p>
-                <p class="powered-by footer-license-icons">
-                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer"
-                        target="_blank" aria-label="Creative Commons">
-                        <i class="fab fa-creative-commons fa-2x" aria-hidden="true"></i>
-                        <i class="fab fa-creative-commons-by fa-2x" aria-hidden="true"></i>
-                        <i class="fab fa-creative-commons-nc fa-2x" aria-hidden="true"></i>
-                        <i class="fab fa-creative-commons-nd fa-2x" aria-hidden="true"></i>
-                    </a>
-                </p>
-                <p class="powered-by">
-                    Published with <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank"
-                        rel="noopener">Wowchemy</a> — the free, <a
-                        href="https://github.com/wowchemy/wowchemy-hugo-themes" target="_blank" rel="noopener">open
-                        source</a> website builder that empowers creators.
-                </p>
-            </footer>
-        </div>
-    </div>
-    <script src="./assets/js/vendor-bundle.min.b73dfaac3b6499dc997741748a7c3fe2.js"></script>
-    <script src="./assets/js/imagesloaded.pkgd.min.js"></script>
-    <script src="./assets/js/isotope.pkgd.min.js"></script>
-    <script src="./assets/js/highlight.min.js"></script>
-    <script src="./assets/js/r.min.js"></script>
-    <script src="./assets/js/latex.min.js"></script>
-    <script id="search-hit-fuse-template" type="text/x-template">
-        <div class="search-hit" id="summary-{{key}}">
-          <div class="search-hit-content">
-            <div class="search-hit-name">
-              <a href="{{relpermalink}}">{{title}}</a>
-              <div class="article-metadata search-hit-type">{{type}}</div>
-              <p class="search-hit-description">{{snippet}}</p>
-            </div>
+            <ul class="news-list">
+              <li class="news-item">
+                <span class="news-date">2026.12</span>
+                <span data-en="Launched our 3D &amp; empirical companion web explorer for <em>Everyday Mobility Fluctuations in 18 US Disasters</em> (<a href='./projects/FFR_mobility/index.html'>Interactive System ↗</a>) and posted our co-first-author preprint on post-disaster trip-distance redistribution (<a href='https://arxiv.org/html/2612.12361'>arXiv:2612.12361</a>)."
+                      data-zh="上线全美 18 场灾害日常移动涨落论文的 3D 双城沙盒与实证交互系统（<a href='./projects/FFR_mobility/index.html'>交互网页 ↗</a>），并发布共同一作灾后出行距离重分布预印本（<a href='https://arxiv.org/html/2612.12361'>arXiv:2612.12361</a>）。">
+                  Launched our 3D &amp; empirical companion web explorer for <em>Everyday Mobility Fluctuations in 18 US Disasters</em> (<a href="./projects/FFR_mobility/index.html">Interactive System ↗</a>) and posted our co-first-author preprint on post-disaster trip-distance redistribution (<a href="https://arxiv.org/html/2612.12361">arXiv:2612.12361</a>).
+                </span>
+              </li>
+              <li class="news-item">
+                <span class="news-date">2026.11</span>
+                <span data-en="Our paper on quantum range queries for spatiotemporal-semantic trajectories appeared at <strong>ACM SIGSPATIAL Q-Spatial '26</strong> (<a href='https://doi.org/10.1145/3849728.3849843'>DOI</a>)."
+                      data-zh="时空语义轨迹混合量子范围查询论文发表于 <strong>ACM SIGSPATIAL Q-Spatial '26</strong>（<a href='https://doi.org/10.1145/3849728.3849843'>DOI</a>）。">
+                  Our paper on quantum range queries for spatiotemporal-semantic trajectories appeared at <strong>ACM SIGSPATIAL Q-Spatial '26</strong> (<a href="https://doi.org/10.1145/3849728.3849843">DOI</a>).
+                </span>
+              </li>
+              <li class="news-item">
+                <span class="news-date">2026.09</span>
+                <span data-en="<em>GeoPhysAdapter</em> accepted in <strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong> (<a href='https://doi.org/10.1016/j.isprsjprs.2026.09.035'>Vol. 243, 140–159</a>)."
+                      data-zh="跨域滑坡视觉基础模型尺度匹配适配研究 <em>GeoPhysAdapter</em> 被遥感顶刊 <strong>ISPRS JPRS</strong> 接收发表（<a href='https://doi.org/10.1016/j.isprsjprs.2026.09.035'>Vol. 243</a>）。">
+                  <em>GeoPhysAdapter</em> accepted in <strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong> (<a href="https://doi.org/10.1016/j.isprsjprs.2026.09.035">Vol. 243, 140–159</a>).
+                </span>
+              </li>
+              <li class="news-item">
+                <span class="news-date">2026.08</span>
+                <span data-en="Released our first-author generative synthetic population preprint (<a href='https://arxiv.org/pdf/2608.12768'>arXiv:2608.12768</a>) and won two Third Prizes at the <strong>4th International Conference on Urban Science and Intelligence</strong>."
+                      data-zh="发布第一作者地理显式多属性合成人口生成框架预印本（<a href='https://arxiv.org/pdf/2608.12768'>arXiv:2608.12768</a>），并在第四届城市科学大会（2026）获两项赛事三等奖。">
+                  Released our first-author generative synthetic population preprint (<a href="https://arxiv.org/pdf/2608.12768">arXiv:2608.12768</a>) and won two Third Prizes at the <strong>4th International Conference on Urban Science and Intelligence</strong>.
+                </span>
+              </li>
+              <li class="news-item">
+                <span class="news-date">2026.07</span>
+                <span data-en="First-author article on competing feedback channels and collective emotion phase transitions published in <strong>Chaos, Solitons &amp; Fractals</strong> (<a href='http://www.sciencedirect.com/science/article/pii/S0960077926004443'>Vol. 208, 118303</a>)."
+                      data-zh="第一作者论文发表于非线性物理与复杂系统期刊 <strong>Chaos, Solitons &amp; Fractals</strong>（<a href='http://www.sciencedirect.com/science/article/pii/S0960077926004443'>Vol. 208, 118303</a>）。">
+                  First-author article on competing feedback channels and collective emotion phase transitions published in <strong>Chaos, Solitons &amp; Fractals</strong> (<a href="http://www.sciencedirect.com/science/article/pii/S0960077926004443">Vol. 208, 118303</a>).
+                </span>
+              </li>
+            </ul>
           </div>
         </div>
-      </script>
-    <script src="./assets/js/fuse.min.js"></script>
-    <script src="./assets/js/jquery.mark.min.js"></script>
-    <script id="page-data" type="application/json">
-    { "use_headroom": false }
-    </script>
-    <script src="./assets/js/wowchemy.min.8d4d8153892cfbab558385d33f14509c.js"></script>
-    <div id="modal" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">Cite</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">×</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <pre><code class="tex hljs latex"></code></pre>
-                </div>
-                <div class="modal-footer">
-                    <a class="btn btn-outline-primary my-1 js-copy-cite" href="https://wujlin.github.io/#"
-                        target="_blank">
-                        <i class="fas fa-copy"></i> Copy
-                    </a>
-                    <a class="btn btn-outline-primary my-1 js-download-cite" href="https://wujlin.github.io/#"
-                        target="_blank">
-                        <i class="fas fa-download"></i> Download
-                    </a>
-                    <div id="modal-error"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <script src="./assets/js/wowchemy-publication.ee00aa4e09ee62617fe2dc15bfcb3f7b.js" type="module"></script>
-    <iframe id="netlify-identity-widget" title="Netlify identity widget"
-        style="position: fixed; top: 0; left: 0; border: none; width: 100%; height: 100%; overflow: visible; background: transparent; display: none; z-index: 99; "
-        src="assets/src/saved_resource.html"></iframe>
-</body>
+      </div>
+    </section>
 
+    <!-- Three Crisp Research Pillars (Replaces Clipped ECharts Skill Bubbles) -->
+    <section id="research" class="academic-section">
+      <div class="section-head">
+        <h2 class="section-title" data-en="Research Agenda" data-zh="核心研究版图 · Research Agenda">Research Agenda</h2>
+        <span class="section-sub" data-en="Bridging human mobility physics, trustworthy GeoAI, and collective social dynamics" data-zh="贯通城市移动性统计物理、可信地理空间智能与群体社会网络动力学">Bridging human mobility physics, trustworthy GeoAI, and collective social dynamics</span>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR I · MOBILITY &amp; RESILIENCE</div>
+          <h3 class="pillar-name" data-en="Human Mobility &amp; Disaster Dynamics" data-zh="人类移动性与灾害涨落动力学">Human Mobility &amp; Disaster Dynamics</h3>
+          <p class="pillar-desc"
+             data-en="Fluctuation-response laws of everyday routines, nonlinear neighbourhood aggregation gaps, post-disaster trip redistribution, and equitable multimodal urban transport."
+             data-zh="日常移动涨落—响应统计物理机制、非线性社区聚合盲区、灾后出行距离重分布，以及多模式公共交通效率与公平性评估。">
+            Fluctuation-response laws of everyday routines, nonlinear neighbourhood aggregation gaps, post-disaster trip redistribution, and equitable multimodal urban transport.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR II · GEOAI &amp; SPATIAL SCALE</div>
+          <h3 class="pillar-name" data-en="Trustworthy GeoAI &amp; Synthetic Populations" data-zh="地理空间智能与生成式人口底座">Trustworthy GeoAI &amp; Synthetic Populations</h3>
+          <p class="pillar-desc"
+             data-en="Scale-matched physical adaptation of vision foundation models, uncertain geographic context (UGCoP), diffusion-based synthetic populations, and quantum-inspired trajectory queries."
+             data-zh="视觉基础模型的尺度匹配物理先验适配、不确定地理情境问题（UGCoP）、生成式扩散合成人口，以及混合量子轨迹范围索引。">
+            Scale-matched physical adaptation of vision foundation models, uncertain geographic context (UGCoP), diffusion-based synthetic populations, and quantum-inspired trajectory queries.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR III · COLLECTIVE NETWORKS</div>
+          <h3 class="pillar-name" data-en="Collective Emotion &amp; Complex Networks" data-zh="群体情绪相变与复杂社会网络">Collective Emotion &amp; Complex Networks</h3>
+          <p class="pillar-desc"
+             data-en="Phase transitions and early-warning precursors in multi-channel information ecosystems, public sentiment adaptation during crises, and multilayer urban economic networks."
+             data-zh="多信道反馈竞争下的群体情绪极化相变与早期预警指标、公共危机舆论演化网络，以及多层城市经济韧性网络建模。">
+            Phase transitions and early-warning precursors in multi-channel information ecosystems, public sentiment adaptation during crises, and multilayer urban economic networks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual-First Selected Publications -->
+    <section id="publications" class="academic-section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" data-en="Publications &amp; Working Papers" data-zh="代表性论文与工作论文 · Publications">Publications &amp; Working Papers</h2>
+          <span class="section-sub" data-en="† denotes equal contribution · * denotes corresponding author · Click BibTeX for inline citation" data-zh="† 共同第一作者 · * 通讯作者 · 点击 BibTeX 可直接展开并复制引用">† denotes equal contribution · * denotes corresponding author · Click BibTeX for inline citation</span>
+        </div>
+        <div class="filter-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="selected" data-en="Selected (8)" data-zh="精选代表作 (8)">Selected (8)</button>
+          <button type="button" class="tab-btn" data-filter="all" data-en="All Works (11)" data-zh="全部论文 (11)">All Works (11)</button>
+          <button type="button" class="tab-btn" data-filter="journal" data-en="Peer-Reviewed (7)" data-zh="期刊与会议 (7)">Peer-Reviewed (7)</button>
+          <button type="button" class="tab-btn" data-filter="preprint" data-en="Working Papers (4)" data-zh="预印本与在研 (4)">Working Papers (4)</button>
+        </div>
+      </div>
+      <div id="pub-list-host" class="pub-list"></div>
+    </section>
+
+    <!-- All 6 Interactive Visual Explorers (100% Preserving projects/* Subpages) -->
+    <section id="interactive" class="academic-section">
+      <div class="section-head">
+        <h2 class="section-title" data-en="Interactive Urban &amp; Social Explorers" data-zh="交互式科学可视分析系统 · Interactive Systems">Interactive Urban &amp; Social Explorers</h2>
+        <span class="section-sub" data-en="Companion scrollytelling systems, 3D simulations, and spatial trajectory visual analytics" data-zh="论文配套三维仿真沙盒、空间轨迹可视分析与数据新闻获奖作品（点击卡片直接进入）">Companion scrollytelling systems, 3D simulations, and spatial trajectory visual analytics</span>
+      </div>
+      <div class="systems-grid">
+        <a class="sys-card" href="./projects/FFR_mobility/index.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./projects/FFR_mobility/assets/cover_ffr_mobility.png" alt="FFR 3D Mobility Fluctuation Sandbox" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">2026 · 3D Sandbox &amp; Census Vector Web</span>
+            <h3 class="sys-title" data-en="Everyday Mobility Fluctuations Across 18 US Disasters" data-zh="全美 18 场灾害日常移动涨落与 3D 双城停电沙盒">Everyday Mobility Fluctuations Across 18 US Disasters</h3>
+            <p class="sys-desc" data-en="60fps isometric 3D twin-district blackout simulation paired with empirical validation across 975,092 resident records." data-zh="60fps 三维等轴双城停电微观仿真与 97.5 万居民实证交互地图。">60fps isometric 3D twin-district blackout simulation paired with empirical validation across 975,092 resident records.</p>
+          </div>
+        </a>
+
+        <a class="sys-card" href="./projects/Covid_fatigue/index.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./projects/Covid_fatigue/assets/first_page.png" alt="Tale of Two Cities Pandemic Fatigue" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">2024 · Nature Portfolio HSSC Companion</span>
+            <h3 class="sys-title" data-en="Tale of Two Cities: Pandemic Fatigue in Wuhan &amp; Shanghai" data-zh="双城记：武汉与上海疫情管控情绪演化交互叙事">Tale of Two Cities: Pandemic Fatigue in Wuhan &amp; Shanghai</h3>
+            <p class="sys-desc" data-en="Interactive scrollytelling visual essay tracing public sentiment transitions and semantic networks across containment waves." data-zh="追踪两座超大城市在疫情周期中的情绪网络演化与社会心理韧性。">Interactive scrollytelling visual essay tracing public sentiment transitions and semantic networks across containment waves.</p>
+          </div>
+        </a>
+
+        <a class="sys-card" href="./projects/Sharingbike/Morning_bike_sharing.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./assets/images/sharing_bike_morning.png" alt="Shenzhen Multimodal Bike-Sharing OD" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">2024 · Sustainable Cities &amp; Society</span>
+            <h3 class="sys-title" data-en="Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen" data-zh="深圳公共交通与共享单车多尺度联运 OD 网络">Multimodal Transit &amp; Bike-Sharing OD Networks in Shenzhen</h3>
+            <p class="sys-desc" data-en="Spatial network explorer detecting multiscale community structures and accessibility equity in morning commute flows." data-zh="探测早高峰多模式出行流的社区结构与跨尺度可达性公平。">Spatial network explorer detecting multiscale community structures and accessibility equity in morning commute flows.</p>
+          </div>
+        </a>
+
+        <a class="sys-card" href="./projects/zibo_digital/index.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./projects/zibo_digital/assets/images/zibo_digital.png" alt="The Rise and Fall of Zibo" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">Award Winner · Digital Journalism Viz</span>
+            <h3 class="sys-title" data-en="The Rise and Fall of Zibo: Urban Socio-Economic Dynamics" data-zh="淄博热度兴衰：城市社会经济注意力动力学">The Rise and Fall of Zibo: Urban Socio-Economic Dynamics</h3>
+            <p class="sys-desc" data-en="Award-winning interactive data journalism investigation modeling viral urban attention and economic spillover." data-zh="获数字新闻可视化奖项的城市爆款注意力演化与经济外溢交互作品。">Award-winning interactive data journalism investigation modeling viral urban attention and economic spillover.</p>
+          </div>
+        </a>
+
+        <a class="sys-card" href="./projects/taxi_pm25/index.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./assets/images/taxi_pm.png" alt="Jinan Taxi Tracks and PM2.5" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">Mobile Environmental Sensing</span>
+            <h3 class="sys-title" data-en="Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 in Jinan" data-zh="济南出租车移动感知轨迹与细粒度 PM2.5 时空分布">Mobile Taxi Trajectories &amp; Fine-Scale PM2.5 in Jinan</h3>
+            <p class="sys-desc" data-en="3D spatiotemporal visualization coupling urban vehicle trajectories with fine-grained air pollution exposure fields." data-zh="耦合城市出租车三维轨迹流与细粒度空气污染暴露场的时空可视分析。">3D spatiotemporal visualization coupling urban vehicle trajectories with fine-grained air pollution exposure fields.</p>
+          </div>
+        </a>
+
+        <a class="sys-card" href="./projects/sz_trips/index.html" style="text-decoration:none">
+          <div class="sys-thumb"><img src="./assets/images/track.png" alt="Shenzhen 3D Taxi Tracks and Buildings" loading="lazy" /></div>
+          <div class="sys-body">
+            <span class="sys-tag">3D Urban Morphology &amp; Flows</span>
+            <h3 class="sys-title" data-en="Shenzhen 3D Mobility Flows &amp; Building Morphology" data-zh="深圳城市三维建筑形态与动态出租车轨迹流">Shenzhen 3D Mobility Flows &amp; Building Morphology</h3>
+            <p class="sys-desc" data-en="WebGL dynamic trajectory rendering across Shenzhen's 3D built environment." data-zh="深圳三维建成环境下的高帧率城市动态交通流 WebGL 可视化。">WebGL dynamic trajectory rendering across Shenzhen's 3D built environment.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Academic Trajectory, Mathematical Notes (posts/*) & Talks (presentations/*) -->
+    <section id="notes" class="academic-section" style="border-bottom:none">
+      <div class="cv-notes-grid">
+        <div>
+          <div class="section-head">
+            <h2 class="section-title" data-en="Education &amp; Academic Appointments" data-zh="教育背景与研究经历">Education &amp; Academic Appointments</h2>
+          </div>
+          <ul class="timeline-list">
+            <li class="tl-row">
+              <span class="tl-year">2025 – Present</span>
+              <div class="tl-main">
+                <strong data-en="Ph.D. Student, Urban Governance and Design (UGOD)" data-zh="城市治理与设计学域 (UGOD) · 博士研究生">Ph.D. Student, Urban Governance and Design (UGOD)</strong>
+                <span data-en="Society Hub, The Hong Kong University of Science and Technology (Guangzhou)" data-zh="香港科技大学（广州）社会枢纽">Society Hub, The Hong Kong University of Science and Technology (Guangzhou)</span>
+              </div>
+            </li>
+            <li class="tl-row">
+              <span class="tl-year">2024.06 – 09</span>
+              <div class="tl-main">
+                <strong data-en="Full-Time Research Assistant · ISEIS, CUHK" data-zh="香港中文大学太空与地球信息科学研究所 (ISEIS) · 全职研究助理">Full-Time Research Assistant · ISEIS, CUHK</strong>
+                <span data-en="Supervised by Prof. Mei-Po Kwan · Hong Kong Smart Traffic Fund (PSRI/44/2208/PR)" data-zh="导师：关美宝教授（Prof. Mei-Po Kwan）· 香港智慧交通基金项目">Supervised by Prof. Mei-Po Kwan · Hong Kong Smart Traffic Fund (PSRI/44/2208/PR)</span>
+              </div>
+            </li>
+            <li class="tl-row">
+              <span class="tl-year">2022 – 2025</span>
+              <div class="tl-main">
+                <strong data-en="M.Sc. in Journalism and Communication" data-zh="新闻与传播学硕士（计算传播与健康/政治传播方向）">M.Sc. in Journalism and Communication</strong>
+                <span data-en="Lanzhou University · Computational Social Science &amp; Complex Networks" data-zh="兰州大学">Lanzhou University · Computational Social Science &amp; Complex Networks</span>
+              </div>
+            </li>
+            <li class="tl-row">
+              <span class="tl-year">2020 – 2023</span>
+              <div class="tl-main">
+                <strong data-en="Part-Time Research Assistant · SMC, Shanghai Jiao Tong University" data-zh="上海交通大学媒体与传播学院 (SMC) · 兼职研究助理">Part-Time Research Assistant · SMC, Shanghai Jiao Tong University</strong>
+                <span data-en="Supervised by Prof. Xueqing Li · Computational &amp; Political Communication" data-zh="合作导师：李雪晴教授 · 社交媒体情绪传播与计算政治传播">Supervised by Prof. Xueqing Li · Computational &amp; Political Communication</span>
+              </div>
+            </li>
+            <li class="tl-row">
+              <span class="tl-year">2017 – 2021</span>
+              <div class="tl-main">
+                <strong data-en="B.A. in Public Administration" data-zh="公共管理学学士（计算社会科学与政治社会学）">B.A. in Public Administration</strong>
+                <span data-en="Sun Yat-sen University" data-zh="中山大学">Sun Yat-sen University</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <h2 class="section-title" data-en="Talks &amp; Mathematical Notes" data-zh="学术报告与统计物理读书札记">Talks &amp; Mathematical Notes</h2>
+          </div>
+          <ul class="notes-list">
+            <li class="note-item">
+              <span class="note-meta">ORAL PRESENTATION · ISPRS GEOSPATIAL WEEK · CAIRO, EGYPT</span>
+              <a class="note-title" href="./presentations/ISPRS.html">Spatio-Temporal Analysis of Urban Economic Resilience During COVID-19 with Multilayer Complex Networks →</a>
+            </li>
+            <li class="note-item">
+              <span class="note-meta">NETWORK DYNAMICS NOTE I · MASTER EQUATION</span>
+              <a class="note-title" href="./posts/top_down_model/">Top-down Dynamics Model: The Master Equation on Networks →</a>
+            </li>
+            <li class="note-item">
+              <span class="note-meta">NETWORK DYNAMICS NOTE II · PERCOLATION THEORY</span>
+              <a class="note-title" href="./posts/percolation/">Percolation Model on Virus Propagation Networks →</a>
+            </li>
+            <li class="note-item">
+              <span class="note-meta">NETWORK DYNAMICS NOTE III · MEAN-FIELD APPROXIMATION</span>
+              <a class="note-title" href="./posts/mean_field/">Mean-Field Model for Homogeneous Networks →</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner" style="border-top: 1px solid var(--border-light); padding-top: 18px;">
+      <div>
+        <strong style="color:var(--ink-primary)">Jinlin Wu (巫金林)</strong><br/>
+        <span data-en="Thrust of Urban Governance and Design (UGOD), Society Hub, The Hong Kong University of Science and Technology (Guangzhou), Nansha, Guangzhou 511400, China"
+              data-zh="中国广州市南沙区笃学路 1 号 · 香港科技大学（广州）社会枢纽 城市治理与设计学域 (511400)">
+          Thrust of Urban Governance and Design (UGOD), Society Hub, The Hong Kong University of Science and Technology (Guangzhou), Nansha, Guangzhou 511400, China
+        </span>
+      </div>
+      <div style="text-align:right">
+        <a href="mailto:jwu923@connect.hkust-gz.edu.cn">jwu923@connect.hkust-gz.edu.cn</a> · <a href="mailto:wujlin5@gmail.com">wujlin5@gmail.com</a><br/>
+        <span>© 2026 Jinlin Wu · All legacy project &amp; post permalinks preserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/pi_academic.js"></script>
+</body>
 </html>

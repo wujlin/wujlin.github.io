@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-review="false">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters</title>
+  <meta name="description" content="Interactive 3D urban fluctuation sandbox and empirical explorer across 975,092 tracked resident records in 18 US disasters (10,728 census tracts)." />
+  <meta property="og:title" content="Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters" />
+  <meta property="og:description" content="Interactive research companion: 3D twin-district blackout simulation, 18 US disasters across 16 states, and nonlinear spatial averaging across 10,728 census tracts." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./src/styles/senseable.css" />
+</head>
+<body>
+  <!-- MIT Senseable Signature 1px Viewport Reticle -->
+  <div class="viewport-reticle" aria-hidden="true">
+    <div class="reticle-corner tl"></div>
+    <div class="reticle-corner tr"></div>
+    <div class="reticle-corner bl"></div>
+    <div class="reticle-corner br"></div>
+  </div>
+
+  <!-- Top Telemetry Header (with wujlin5 Personal Homepage Subpage Return Pill) -->
+  <header class="top-hud">
+    <div class="hud-brand mono">
+      <a id="hud-home-link" class="hud-home-link author-only" href="../../index.html#projects" data-i18n="homeLinkText" title="Back to Jinlin Wu Personal Homepage">← Personal Site</a>
+      <span class="hud-brand-mark">FFR · 3D</span>
+      <span data-i18n="hudBrand">URBAN MOBILITY &amp; STATISTICAL PHYSICS</span>
+    </div>
+    <nav class="hud-nav mono" aria-label="Chapters">
+      <a href="#sec-00" class="active" data-i18n="nav0">00 Paradox</a>
+      <a href="#sec-world" data-i18n="navW">01 3D City</a>
+      <a href="#sec-01" data-i18n="nav1">Fig. 1 Scope</a>
+      <a href="#sec-02" data-i18n="nav2">Fig. 2 Group Peak</a>
+      <a href="#sec-03" data-i18n="nav3">Fig. 3 Spatial Gap</a>
+      <a href="#sec-04" data-i18n="nav4">Fig. 4 Outage Gaps</a>
+      <a href="#sec-ed" data-i18n="navED">05 Rule &amp; Scope</a>
+      <a href="#sec-05" data-i18n="nav5">Methods</a>
+    </nav>
+    <div class="hud-actions mono">
+      <button id="btn-review" class="hud-btn" type="button" title="Toggle Double-Blind Peer Review Mode">Author View</button>
+      <button id="btn-lang" class="hud-btn" type="button">中文 / EN</button>
+      <button id="btn-theme" class="hud-btn" type="button">Paper Stage</button>
+    </div>
+    <div class="scroll-progress-track">
+      <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Bottom-Left Sticky Node-Chain Chapter Stepper -->
+  <div class="node-stepper mono" aria-label="Chapter Stepper">
+    <button class="stepper-node active" data-target="sec-00" title="00 Paradox &amp; Overview"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-world" title="01 3D Urban Fluctuation Sandbox"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-01" title="Figure 1: 18 Disasters &amp; Framework"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-02" title="Figure 2: Within-Tract Group Peak"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-03" title="Figure 3: Hidden Socioeconomic Geography"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-04" title="Figure 4: Outage Gaps &amp; Raincloud"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-ed" title="05 Rule Alignment &amp; 54-Disaster Scope"></button>
+    <span class="stepper-link"></span>
+    <button class="stepper-node" data-target="sec-05" title="Methods &amp; Citation"></button>
+    <span id="stepper-active-label" class="stepper-label">00 Paradox</span>
+  </div>
+
+  <!-- Floating Tooltip -->
+  <div id="floating-tooltip" class="floating-tooltip"></div>
+
+  <main class="page-shell">
+    <!-- =================================================================== -->
+    <!-- ACT 00: HERO STAGE & FIVE-STEP PARADOX                              -->
+    <!-- =================================================================== -->
+    <section id="sec-00" class="hero-stage">
+      <canvas id="hero-pulse-canvas"></canvas>
+
+      <div class="hero-content">
+        <div class="eyebrow-tag mono" data-i18n="eyebrow">COMPANION INTERACTIVE SUBPAGE · 18 US DISASTERS ACROSS 16 STATES</div>
+        <h1 class="hero-title" data-i18n="heroTitle">
+          Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters
+        </h1>
+        <p class="hero-lead" data-i18n="heroLead"></p>
+
+        <div class="hero-paradox-strip">
+          <div class="paradox-card">
+            <div class="paradox-card-label mono" data-i18n="paradoxConventionalLabel">The Crisis Mobility Literature Paradox</div>
+            <p class="paradox-card-text" data-i18n="paradoxConventionalText"></p>
+          </div>
+          <div class="paradox-card highlight">
+            <div class="paradox-card-label mono" data-i18n="paradoxFluctuationLabel">Nonlinear NEAP Parallel &amp; Everyday Fluctuation</div>
+            <p class="paradox-card-text" data-i18n="paradoxFluctuationText"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="telemetry-cell">
+          <div class="telemetry-num mono">975,092</div>
+          <div class="telemetry-title" data-i18n="stat1Title">Tracked Resident Records</div>
+          <div class="telemetry-sub" data-i18n="stat1Sub"></div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-num mono">+4.28 <span class="unit-accent">pp</span></div>
+          <div class="telemetry-title" data-i18n="stat2Title">Within-Tract High-End Downturn</div>
+          <div class="telemetry-sub" data-i18n="stat2Sub"></div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-num mono">112 <span class="unit-accent">/ 118</span></div>
+          <div class="telemetry-title" data-i18n="stat3Title">Tract Prediction Improvement</div>
+          <div class="telemetry-sub" data-i18n="stat3Sub"></div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-num mono">r = 0.99 <span class="unit-accent">· 6/6</span></div>
+          <div class="telemetry-title" data-i18n="stat4Title">Baseline χ vs. Outage Profile</div>
+          <div class="telemetry-sub" data-i18n="stat4Sub"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ACT 01: 3D URBAN FLUCTUATION-PHYSICS CITY SIMULATION SANDBOX        -->
+    <!-- =================================================================== -->
+    <section id="sec-world" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="chWIdx">3D URBAN SANDBOX · MICROSCOPIC PHYSICS</strong>
+          <span data-i18n="chWSub">Interactive 3D Twin-District Simulation</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="chWTitle"></h2>
+          <p data-i18n="chWDesc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <div class="world-command-bar mono">
+          <div class="world-status-readout">
+            <strong id="world-day-readout" style="font-size:0.9rem;color:var(--text-primary)">DAY -4</strong>
+            <span id="world-phase-pill" class="world-phase-pill">ROUTINE 3D URBAN COMMUTE (h = 0)</span>
+          </div>
+          <div class="control-group">
+            <button id="btn-world-play" class="hud-btn mono" type="button">⏸ Pause</button>
+            <button id="btn-world-shock" class="hud-btn shock-btn mono" type="button" data-i18n="worldTriggerShock">Trigger 3D City Blackout (Days 0 to 6)</button>
+            <button id="btn-world-hold" class="hud-btn mono" type="button" data-i18n="worldHoldShock">Hold Blackout Field</button>
+            <button id="btn-world-reset" class="hud-btn mono" type="button" data-i18n="worldResetFig1">Reset to Fig. 1 Reference (-h = 1.0)</button>
+            <div class="pill-group">
+              <button id="btn-cam-iso" class="pill-btn" type="button" data-i18n="camIso">3D Isometric</button>
+              <button id="btn-cam-street" class="pill-btn" type="button" data-i18n="camStreet">Street View</button>
+              <button id="btn-cam-top" class="pill-btn" type="button" data-i18n="camTop">Aerial Plan</button>
+              <button id="btn-cam-orbit" class="pill-btn" type="button" data-i18n="camOrbit">Auto-Orbit</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="sandbox-controls-grid">
+          <div class="slider-box">
+            <div class="slider-top">
+              <span data-i18n="slShockMagLabel">Shared Disruption Log-Odds Shift (-h)</span>
+              <span id="val-shock-mag" class="slider-val mono">-h = 1.00 (0.37x odds)</span>
+            </div>
+            <input id="sl-shock-mag" type="range" min="0.10" max="2.20" step="0.05" value="1.00" />
+            <div class="slider-hint" data-i18n="slShockMagHint"></div>
+          </div>
+          <div class="slider-box">
+            <div class="slider-top">
+              <span data-i18n="slMuLabel">Shared Average Local Activity (μ)</span>
+              <span id="val-world-mu" class="slider-val mono">μ = 60%</span>
+            </div>
+            <input id="sl-world-mu" type="range" min="0.40" max="0.80" step="0.02" value="0.60" />
+            <div class="slider-hint" data-i18n="slMuHint"></div>
+          </div>
+          <div class="slider-box">
+            <div class="slider-top">
+              <span data-i18n="slSpreadLabel">Spread Across Residents in District B (V)</span>
+              <span id="val-world-pol" class="slider-val mono">V_B = 0.135</span>
+            </div>
+            <input id="sl-world-pol" type="range" min="0.00" max="1.00" step="0.01" value="1.00" />
+            <div class="slider-hint" data-i18n="slSpreadHint"></div>
+          </div>
+        </div>
+
+        <div class="world-arena-frame">
+          <canvas id="world-arena-canvas"></canvas>
+        </div>
+
+        <div class="world-bottom-deck">
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <h3 class="sub-stage-title" data-i18n="oscTitle"></h3>
+                <p class="sub-stage-sub" data-i18n="oscSub"></p>
+              </div>
+            </div>
+            <div style="width:100%">
+              <canvas id="world-osc-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <h3 class="sub-stage-title" data-i18n="wellTitle"></h3>
+                <p class="sub-stage-sub" data-i18n="wellSub"></p>
+              </div>
+              <div class="pill-group mono">
+                <button class="pill-btn" type="button" data-pick-r="0.15">15%</button>
+                <button class="pill-btn active" type="button" data-pick-r="0.60">60%</button>
+                <button class="pill-btn" type="button" data-pick-r="0.90">90%</button>
+              </div>
+            </div>
+            <div style="width:100%">
+              <canvas id="world-well-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- MANUSCRIPT FIGURE 1 (a: CONUS Vector Map, b: Routines, c: Arch/Bar) -->
+    <!-- =================================================================== -->
+    <section id="sec-01" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="ch1Idx">MANUSCRIPT FIGURE 1 · SCOPE &amp; NONLINEAR AGGREGATION</strong>
+          <span data-i18n="ch1Sub">Panels a, b, c · 103 Counties in 16 States</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="ch1Title"></h2>
+          <p data-i18n="ch1Desc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <div class="sub-stage" style="margin-bottom:18px">
+          <div class="sub-stage-header">
+            <div>
+              <div class="sub-title-row">
+                <span class="panel-badge">a</span>
+                <h3 class="sub-stage-title" data-i18n="f1aTitle"></h3>
+              </div>
+              <p class="sub-stage-sub" data-i18n="f1aSub"></p>
+            </div>
+            <div class="pill-group mono">
+              <button class="pill-btn active" data-state-key="fig1HazardFilter" data-state-val="all">All (103 counties)</button>
+              <button class="pill-btn" data-state-key="fig1HazardFilter" data-state-val="tropical" style="color:#D5697F">● Tropical cyclone</button>
+              <button class="pill-btn" data-state-key="fig1HazardFilter" data-state-val="winter" style="color:#8F7BB8">● Winter storm / ice</button>
+              <button class="pill-btn" data-state-key="fig1HazardFilter" data-state-val="wind_fire" style="color:#C89F4F">● Severe wind / fire</button>
+              <button class="pill-btn" data-state-key="fig1HazardFilter" data-state-val="urban_flood" style="color:#6BA7B7">● Urban flooding</button>
+            </div>
+          </div>
+          <div style="width:100%">
+            <canvas id="fig1a-map-canvas"></canvas>
+          </div>
+        </div>
+
+        <div class="dual-stage" style="grid-template-columns: 0.94fr 1.06fr">
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">b</span>
+                  <h3 class="sub-stage-title" data-i18n="f1bTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f1bSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig1b-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">c</span>
+                  <h3 class="sub-stage-title" data-i18n="f1cTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f1cSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig1c-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="equation-strip">
+          <div class="eq-box">
+            <div class="eq-label mono">Individual Fluctuation-Response</div>
+            <div class="eq-formula mono">∂g_odds(rᵢ) / ∂h |₀ = rᵢ (1 − rᵢ)</div>
+            <div class="eq-note">Falsifiable downturn at high rates (60% → 24.4 pp vs. 90% → 13.2 pp under h = −1).</div>
+          </div>
+          <div class="eq-box">
+            <div class="eq-label mono">Nonlinear Parallel to NEAP</div>
+            <div class="eq-formula mono">E_g = μ_g (1 − μ_g) − V_g</div>
+            <div class="eq-note">Spatial averaging erases spread across residents V_g (A: E = 0.24 vs. B: E = 0.11 at μ = 60%).</div>
+          </div>
+          <div class="eq-box">
+            <div class="eq-label mono">Expected Neighbourhood Decline Gap</div>
+            <div id="fig1-live-readout" class="eq-formula mono" style="color:var(--accent-teal)">A: 24.4 pp vs. B: 11.5 pp (Δ = +12.9 pp)</div>
+            <div class="eq-note">Synchronized live with the 3D city simulation parameters above.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- MANUSCRIPT FIGURE 2 (2a, 2b, 2c 1:1 Invariance, 2d 18 Disasters)    -->
+    <!-- =================================================================== -->
+    <section id="sec-02" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="ch2Idx">MANUSCRIPT FIGURE 2 · IN-PLACE INDIVIDUAL MECHANISM</strong>
+          <span data-i18n="ch2Sub">Panels a, b, c, d · 118 County Units &amp; 24,964 Tract Observations</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="ch2Title"></h2>
+          <p data-i18n="ch2Desc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <div class="control-toolbar">
+          <div class="control-group">
+            <span class="control-label mono" data-i18n="ctrlWeight">Weighting</span>
+            <div class="pill-group">
+              <button class="pill-btn active" data-state-key="fig2Weight" data-state-val="county" data-i18n="wtCounty"></button>
+              <button class="pill-btn" data-state-key="fig2Weight" data-state-val="event" data-i18n="wtEvent"></button>
+            </div>
+          </div>
+          <div class="control-group">
+            <span class="control-label mono">Hazard Filter (Panels c &amp; d)</span>
+            <div class="pill-group mono">
+              <button class="pill-btn active" data-state-key="fig2HazardFilter" data-state-val="all">All (118 units · 18 disasters)</button>
+              <button class="pill-btn" data-state-key="fig2HazardFilter" data-state-val="tropical" style="color:#D5697F">● Tropical</button>
+              <button class="pill-btn" data-state-key="fig2HazardFilter" data-state-val="winter" style="color:#8F7BB8">● Winter</button>
+              <button class="pill-btn" data-state-key="fig2HazardFilter" data-state-val="wind_fire" style="color:#C89F4F">● Wind/fire</button>
+              <button class="pill-btn" data-state-key="fig2HazardFilter" data-state-val="urban_flood" style="color:#6BA7B7">● Flood</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quad-stage-2x2">
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">a</span>
+                  <h3 class="sub-stage-title" data-i18n="f2aTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f2aSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:315px">
+              <canvas id="fig2a-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-line" style="background:var(--text-primary)"></span>Observed (95% shape CI)</span>
+              <span class="legend-item" style="color:#4F93A6"><span class="swatch-dash"></span>Common odds change (+6.80 pp)</span>
+              <span class="legend-item" style="color:var(--text-muted)"><span class="swatch-dash"></span>Proportional drop (−4.70 pp)</span>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">b</span>
+                  <h3 class="sub-stage-title" data-i18n="f2bTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f2bSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:315px">
+              <canvas id="fig2b-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-line" style="background:var(--text-primary)"></span>All days (95% CI &amp; County IQR)</span>
+              <span class="legend-item" style="color:#8F7BB8"><span class="swatch-dash"></span>Excluding outside travel</span>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">c</span>
+                  <h3 class="sub-stage-title" data-i18n="f2cTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f2cSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:360px">
+              <canvas id="fig2c-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="background:#D5697F"></span>Tropical cyclone</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#8F7BB8"></span>Winter storm / ice</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#C89F4F"></span>Severe wind / fire</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#6BA7B7"></span>Urban flooding</span>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">d</span>
+                  <h3 class="sub-stage-title" data-i18n="f2dTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f2dSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:360px">
+              <canvas id="fig2d-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="border:1.8px solid var(--text-secondary)"></span>County overall</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--text-primary)"></span>Within same tract</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--text-muted);width:6px;height:6px"></span>Single county (n = 118)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- MANUSCRIPT FIGURE 3 (3a FOREST, 3b PREDICTION GAINS, 3c HARRIS)     -->
+    <!-- =================================================================== -->
+    <section id="sec-03" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="ch3Idx">MANUSCRIPT FIGURE 3 · HIDDEN SOCIOECONOMIC GEOGRAPHY</strong>
+          <span data-i18n="ch3Sub">Panels a, b, c · 10,728 Scored Residential Census Tracts</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="ch3Title"></h2>
+          <p data-i18n="ch3Desc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <div class="dual-stage-equal" style="margin-bottom:18px">
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">a</span>
+                  <h3 class="sub-stage-title" data-i18n="f3aTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f3aSub"></p>
+              </div>
+              <div class="pill-group">
+                <button class="pill-btn active" data-state-key="fig3Weight" data-state-val="county" data-i18n="wtCounty"></button>
+                <button class="pill-btn" data-state-key="fig3Weight" data-state-val="event" data-i18n="wtEvent"></button>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig3a-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="border:1.8px solid #8B98A0"></span>Average activity (μ)</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#42869A"></span>Everyday fluctuation (E)</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--text-primary);transform:rotate(45deg);border-radius:1px;width:8px;height:8px"></span>Expected decline (χ)</span>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">b</span>
+                  <h3 class="sub-stage-title" data-i18n="f3bTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f3bSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig3b-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-line" style="background:#266777"></span>Natural spline (0–38.9 pp 95% CI)</span>
+              <span class="legend-item"><span class="swatch-dot" style="border:1.8px solid #788892"></span>Boundary fit (4 Sally counties)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-stage" style="margin-bottom:18px">
+          <div class="sub-stage-header">
+            <div>
+              <div class="sub-title-row">
+                <span class="panel-badge">c</span>
+                <h3 class="sub-stage-title" data-i18n="f3cTitle"></h3>
+              </div>
+              <p class="sub-stage-sub" data-i18n="f3cSub"></p>
+            </div>
+            <div class="pill-group mono">
+              <button class="pill-btn active" data-state-key="harrisMapMode" data-state-val="tri" data-i18n="mapModeTri"></button>
+              <button class="pill-btn" data-state-key="harrisMapMode" data-state-val="ev" data-i18n="mapModeEV"></button>
+            </div>
+          </div>
+          <div style="width:100%">
+            <canvas id="fig3c-maps-canvas"></canvas>
+          </div>
+        </div>
+
+        <div class="sub-stage">
+          <div class="sub-stage-header">
+            <div>
+              <h3 class="sub-stage-title" data-i18n="f3dTitle"></h3>
+              <p class="sub-stage-sub" data-i18n="f3dSub"></p>
+            </div>
+            <div class="pill-group mono">
+              <button class="pill-btn active" data-state-key="phaseColorBy" data-state-val="income">Median Income</button>
+              <button class="pill-btn" data-state-key="phaseColorBy" data-state-val="V">Spread (V)</button>
+              <button class="pill-btn" data-state-key="phaseColorBy" data-state-val="no_vehicle">No Vehicle</button>
+              <button class="pill-btn" data-state-key="phaseColorBy" data-state-val="service_jobs">Service &amp; Trades</button>
+            </div>
+          </div>
+          <div class="canvas-wrap" style="min-height:255px">
+            <canvas id="harris-phase-canvas"></canvas>
+          </div>
+          <div id="harris-tract-readout" class="legend-row mono" style="font-size:0.72rem;justify-content:space-between"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- MANUSCRIPT FIGURE 4 (NEW 2x2 FOUR-GENRE SYNTHESIS: 4a, 4b, 4c, 4d!) -->
+    <!-- =================================================================== -->
+    <section id="sec-04" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="ch4Idx">MANUSCRIPT FIGURE 4 · OUTAGE SOCIOECONOMIC GAPS</strong>
+          <span data-i18n="ch4Sub">Panels a, b, c, d · 10,728 All &amp; 10,696 Consistently Observed Tracts</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="ch4Title"></h2>
+          <p data-i18n="ch4Desc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <div class="quad-stage-2x2">
+          <!-- Panel 4a: Vertical Staircase Diverging Paired Bars -->
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">a</span>
+                  <h3 class="sub-stage-title" data-i18n="f4aTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f4aSub"></p>
+              </div>
+              <div class="pill-group">
+                <button class="pill-btn active" data-state-key="fig4aWeight" data-state-val="county" data-i18n="wtCounty"></button>
+                <button class="pill-btn" data-state-key="fig4aWeight" data-state-val="event" data-i18n="wtEvent"></button>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig4a-bars-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="background:#2B758A"></span><span class="swatch-dot" style="background:#A83E58;margin-left:-3px"></span>All residents (CI excludes 0)</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#8B9AA3"></span>CI spans 0</span>
+              <span class="legend-item"><span class="swatch-dot" style="border:1.6px solid var(--text-primary);border-radius:1px;width:8px;height:8px"></span>≥80% observed days</span>
+            </div>
+          </div>
+
+          <!-- Panel 4b: Dodged Decline-Tertile Scissor Fan -->
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">b</span>
+                  <h3 class="sub-stage-title" data-i18n="f4bTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f4bSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig4b-tertile-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="border:1.6px solid var(--text-primary)"></span>CI spans 0</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--text-primary)"></span>CI excludes 0</span>
+              <span class="legend-item">Vertical bars: Simultaneous 95% CI</span>
+              <span class="legend-item"><span class="swatch-line" style="background:#9AA8B2;height:1.5px"></span>Other 3</span>
+            </div>
+          </div>
+
+          <!-- Panel 4c: Vehicle Access Gap Spotlight across All 18 Disasters (with Trait Selector!) -->
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">c</span>
+                  <h3 class="sub-stage-title" data-i18n="f4cTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f4cSub"></p>
+              </div>
+              <div class="pill-group mono">
+                <button class="pill-btn active" data-state-key="fig4cTrait" data-state-val="no_vehicle">No vehicle</button>
+                <button class="pill-btn" data-state-key="fig4cTrait" data-state-val="service_trades_production">Service</button>
+                <button class="pill-btn" data-state-key="fig4cTrait" data-state-val="household_income">Income</button>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig4c-spotlight-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-line" style="background:#A83E58"></span>All</span>
+              <span class="legend-item"><span class="swatch-line" style="background:rgba(194,88,114,0.55);height:1.5px"></span>18 deletions</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:rgba(168,62,88,0.25);border-radius:2px"></span>95% CI</span>
+              <span class="legend-item" style="color:var(--text-primary)"><span class="swatch-dash"></span>≥80%</span>
+              <span class="legend-item mono" style="margin-left:auto">Tracts: 50 · 500 · 4,000</span>
+            </div>
+          </div>
+
+          <!-- Panel 4d: Vertical Bootstrap KDE Raincloud + 18-Deletion Swarm + Sensitivity Checks -->
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">d</span>
+                  <h3 class="sub-stage-title" data-i18n="f4dTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="f4dSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="fig4d-raincloud-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="background:rgba(168,62,88,0.32);border-radius:2px"></span>Bootstrap density &amp; CI</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#CF687E;width:7px;height:7px"></span>18 deletions</span>
+              <span class="legend-item"><span class="swatch-dot" style="border:1.6px solid var(--text-primary);border-radius:1px;width:8px;height:8px"></span>≥80% days</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--text-primary);transform:rotate(45deg);border-radius:1px;width:7px;height:7px"></span>Variance-weighted</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Synchronized Single-Disaster Deletion Bar + Expandable ED Fig. 3 (All 6 Characteristics) -->
+        <div id="jackknife-bar" class="jackknife-bar"></div>
+
+        <div style="margin-top:12px;display:flex;justify-content:flex-end">
+          <button id="btn-toggle-ed3" class="hud-btn mono" type="button" data-i18n="btnExpandED3">Toggle All 6 Characteristics (Extended Data Fig. 3)</button>
+        </div>
+
+        <div id="ed3-drawer" class="ed3-drawer collapsed">
+          <div class="sub-stage-header">
+            <div>
+              <h3 class="sub-stage-title" data-i18n="ed3Title"></h3>
+              <p class="sub-stage-sub" data-i18n="ed3Sub"></p>
+            </div>
+          </div>
+          <div id="ed3-grid-host" class="small-multiples-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ACT 05: MECHANISM PROOF & SCOPE (EXTENDED DATA FIGS. 4 & 5)         -->
+    <!-- =================================================================== -->
+    <section id="sec-ed" class="chapter-section">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="chEDIdx">MECHANISM PROOF &amp; SCOPE · EXTENDED DATA FIGS. 4 &amp; 5</strong>
+          <span data-i18n="chEDSub">Rule Discrimination (r = 0.99) &amp; 54-Disaster Evacuation Boundary</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="chEDTitle"></h2>
+          <p data-i18n="chEDDesc"></p>
+        </div>
+      </div>
+
+      <div class="instrument-panel">
+        <!-- Extended Data Fig. 4 (a: Rule Predictions vs Outage Declines; b: Scaling Across Severity) -->
+        <div class="dual-stage-equal" style="margin-bottom:20px">
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">a</span>
+                  <h3 class="sub-stage-title" data-i18n="ed4aTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="ed4aSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="ed4a-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="border:1.6px solid #6D7E88;border-radius:1px;width:8px;height:8px"></span>Average μ (proportional: 0/6)</span>
+              <span class="legend-item"><span class="swatch-dot" style="border:1.8px solid #2B758A;transform:rotate(45deg);border-radius:1px;width:8px;height:8px"></span>Expected decline χ (odds: 6/6)</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:#2B758A"></span>Outage (all 118)</span>
+              <span class="legend-item">△ Outage (severe)</span>
+            </div>
+          </div>
+
+          <div class="sub-stage">
+            <div class="sub-stage-header">
+              <div>
+                <div class="sub-title-row">
+                  <span class="panel-badge">b</span>
+                  <h3 class="sub-stage-title" data-i18n="ed4bTitle"></h3>
+                </div>
+                <p class="sub-stage-sub" data-i18n="ed4bSub"></p>
+              </div>
+            </div>
+            <div class="canvas-wrap" style="min-height:335px">
+              <canvas id="ed4b-canvas"></canvas>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-line" style="background:#9AA7AF"></span>Mild (slope 0.13)</span>
+              <span class="legend-item"><span class="swatch-line" style="background:var(--text-primary)"></span>All 118 (slope 0.46 · r = 0.99)</span>
+              <span class="legend-item"><span class="swatch-dash"></span>Severe (slope 0.93 → 1:1)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extended Data Fig. 5 (a: 54-Disaster Broken-Axis Scatter; b-e: Daily Timelines) -->
+        <div class="sub-stage">
+          <div class="sub-stage-header">
+            <div>
+              <div class="sub-title-row">
+                <span class="panel-badge">5</span>
+                <h3 class="sub-stage-title" data-i18n="ed5aTitle"></h3>
+              </div>
+              <p class="sub-stage-sub" data-i18n="ed5aSub"></p>
+            </div>
+            <div class="legend-row mono" style="margin:0;padding:0;border:none">
+              <span>● Cyclones</span>
+              <span>▲ Winter storms</span>
+              <span>◆ Other hazards</span>
+            </div>
+          </div>
+          <div style="width:100%">
+            <canvas id="ed5a-catalogue-canvas"></canvas>
+          </div>
+
+          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border-hairline)">
+            <div class="sub-stage-header">
+              <div>
+                <h3 class="sub-stage-title" data-i18n="ed5bTitle"></h3>
+                <p class="sub-stage-sub" data-i18n="ed5bSub"></p>
+              </div>
+              <div class="legend-row" style="margin:0;padding:0;border:none">
+                <span class="legend-item"><span class="swatch-line" style="background:#8E7CC3"></span>Outside travel</span>
+                <span class="legend-item"><span class="swatch-line" style="background:#6BA375"></span>Local activity</span>
+                <span class="legend-item"><span class="swatch-dot" style="background:rgba(148,163,184,0.3);border-radius:1px"></span>Missing day</span>
+              </div>
+            </div>
+            <div id="ed5-timelines-host" class="ed5-timelines-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- METHODS, PROVENANCE & CITATION                                      -->
+    <!-- =================================================================== -->
+    <section id="sec-05" class="chapter-section" style="margin-bottom:24px">
+      <div class="chapter-header">
+        <div class="chapter-index mono">
+          <strong data-i18n="ch5Idx">METHODS &amp; REPRODUCIBILITY</strong>
+          <span data-i18n="ch5Sub">Four-Stage Analytical Framework &amp; Citation</span>
+        </div>
+        <div class="chapter-heading-group">
+          <h2 data-i18n="ch5Title"></h2>
+          <p data-i18n="ch5Desc"></p>
+        </div>
+      </div>
+
+      <div class="methods-grid">
+        <div class="method-card">
+          <h3 data-i18n="m1Title"></h3>
+          <p data-i18n="m1Body"></p>
+        </div>
+        <div class="method-card">
+          <h3 data-i18n="m2Title"></h3>
+          <p data-i18n="m2Body"></p>
+        </div>
+        <div class="method-card">
+          <h3 data-i18n="m3Title"></h3>
+          <p data-i18n="m3Body"></p>
+        </div>
+      </div>
+
+      <div class="citation-block">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+          <span class="mono" style="font-size:0.78rem;color:var(--accent-teal)">LOCKED MANUSCRIPT SUMMARY &amp; BIBTEX</span>
+          <button id="btn-copy-bib" class="hud-btn mono" type="button" data-i18n="copyBibBtn">Copy BibTeX &amp; Manuscript Citation</button>
+        </div>
+        <pre id="bibtex-source" class="citation-pre mono">@article{everyday_mobility_fluctuations_2026,
+  title   = {Everyday mobility fluctuations reveal hidden neighbourhood vulnerability to disasters},
+  year    = {2026},
+  note    = {975,092 tracked resident records across 18 US disasters in 16 states (103 counties; 118 county units; 10,728 residential census tracts; 1,999 whole-disaster bootstrap resamples)}
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="./public/data/ffr_bundle.js"></script>
+  <script src="./src/js/i18n.js"></script>
+  <script src="./src/js/city3d_sandbox.js"></script>
+  <script src="./src/js/app.js"></script>
+</body>
+</html>

@@ -391,13 +391,19 @@ a:hover {
 .featured-figure-link {
   display: block;
   border: 1px solid var(--rule);
-  background: #FFFFFF;
-  padding: 10px;
+  background: transparent;
+  padding: 0;
+  overflow: hidden;
   transition: border-color 0.18s ease;
 }
 
 .featured-figure-link:hover {
   border-color: var(--ink-muted);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .featured-figure-link img {

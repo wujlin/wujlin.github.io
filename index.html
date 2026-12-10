@@ -7,7 +7,24 @@
   <meta name="author" content="Jinlin Wu" />
   <meta name="description" content="Jinlin Wu (巫金林) — Ph.D. Student in Urban Governance and Design at HKUST (Guangzhou). Researching human mobility physics, geospatial AI, urban disaster resilience, and collective social dynamics." />
   <link rel="canonical" href="https://wujlin.github.io/" />
-  <link rel="stylesheet" href="./assets/css/pi_academic.css" />
+  <link rel="stylesheet" href="./assets/css/pi_academic.css?v=20261210c" />
+  <style>
+    /* Inline fallback: if a browser keeps an older cached pi_academic.css, images still stay inside the column. */
+    img { max-width: 100%; height: auto; }
+    .featured-figure-link { display: block; max-width: 100%; }
+    .featured-figure-link img { display: block; width: 100%; max-width: 100%; height: auto; }
+    .explorer-feed { display: flex; flex-direction: column; gap: 22px; }
+    .explorer-row { display: grid; grid-template-columns: 168px 1fr; gap: 20px; align-items: start; }
+    .explorer-thumb { display: block; width: 168px; max-width: 100%; height: 104px; overflow: hidden; }
+    .explorer-thumb img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+    .sec-heading,
+    .essay-title a,
+    .explorer-title a { color: #141413; }
+    @media (max-width: 680px) {
+      .explorer-row { grid-template-columns: 1fr; gap: 8px; }
+      .explorer-thumb { width: 100%; height: 170px; }
+    }
+  </style>
 </head>
 <body id="top">
 
@@ -156,14 +173,14 @@
           Across 975,092 resident records in 18 US disasters, neighbours who go out almost daily cut back less during blackouts than alternating neighbours (+4.28 pp within the same tract)—revealing how spatial averages mask routine constraints before hazards strike. Includes a real-time 3D twin-district blackout simulation and census-tract explorer.
         </p>
         <a class="featured-figure-link" href="./projects/FFR_mobility/index.html">
-          <img src="./projects/FFR_mobility/assets/fig_1_paper.png" alt="Eighteen US disasters across 16 states and nonlinear neighbourhood routine aggregation" loading="lazy" />
+          <img src="./assets/images/home_cards/ffr_3d_diptych_cover.jpg" alt="Routine baseline versus power outage shock in the interactive 3D twin-district simulation" width="1560" height="580" fetchpriority="high" decoding="async" />
         </a>
       </article>
 
       <div class="explorer-feed">
         <article class="explorer-row">
           <a class="explorer-thumb" href="./projects/disaster_redistribution/index.html">
-            <img src="./projects/disaster_redistribution/assets/preview_card.png" alt="Trip-distance redistribution during urban disaster recovery" loading="lazy" />
+            <img src="./assets/images/home_cards/aag_preview_web.jpg" alt="Trip-distance redistribution during urban disaster recovery" width="1100" height="619" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="2026 · Interactive Companion" data-zh="2026 · 论文配套交互系统">2026 · Interactive Companion</div>
@@ -176,7 +193,7 @@
 
         <article class="explorer-row">
           <a class="explorer-thumb" href="./projects/Covid_fatigue/index.html">
-            <img src="./projects/Covid_fatigue/assets/first_page.png" alt="Tale of Two Cities: Pandemic Fatigue in Wuhan and Shanghai" loading="lazy" />
+            <img src="./assets/images/home_cards/covid_fatigue_web.jpg" alt="Tale of Two Cities: Pandemic Fatigue in Wuhan and Shanghai" width="1200" height="592" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="2024 · Humanities &amp; Social Sciences Communications" data-zh="2024 · Nature 子刊 HSSC 配套交互叙事">2024 · Humanities &amp; Social Sciences Communications</div>
@@ -189,7 +206,7 @@
 
         <article class="explorer-row">
           <a class="explorer-thumb" href="./projects/Sharingbike/Morning_bike_sharing.html">
-            <img src="./assets/images/sharing_bike_morning.png" alt="Multimodal Transit and Bike-Sharing OD Networks in Shenzhen" loading="lazy" />
+            <img src="./assets/images/home_cards/sharing_bike_web.jpg" alt="Multimodal Transit and Bike-Sharing OD Networks in Shenzhen" width="1200" height="554" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="2024 · Sustainable Cities and Society" data-zh="2024 · Sustainable Cities and Society 配套地图">2024 · Sustainable Cities and Society</div>
@@ -202,7 +219,7 @@
 
         <article class="explorer-row">
           <a class="explorer-thumb" id="sys-card-zibo" href="./projects/zibo_digital/index.html">
-            <img src="./projects/zibo_digital/assets/images/zibo_digital.png" alt="The Rise and Fall of Zibo" loading="lazy" />
+            <img src="./assets/images/home_cards/zibo_digital_web.jpg" alt="The Rise and Fall of Zibo" width="1200" height="631" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="2023 · 8th China Data Journalism Competition Award" data-zh="2023 · 第八届中国数据新闻大赛获奖作品">2023 · 8th China Data Journalism Competition Award</div>
@@ -215,7 +232,7 @@
 
         <article class="explorer-row">
           <a class="explorer-thumb" href="./projects/taxi_pm25/index.html">
-            <img src="./assets/images/taxi_pm.png" alt="Mobile Taxi Trajectories and Fine-Scale PM2.5 in Jinan" loading="lazy" />
+            <img src="./assets/images/home_cards/taxi_pm_web.jpg" alt="Mobile Taxi Trajectories and Fine-Scale PM2.5 in Jinan" width="1100" height="617" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="Spatial Environmental Sensing · Jinan" data-zh="城市移动环境感知 · 济南">Spatial Environmental Sensing · Jinan</div>
@@ -228,7 +245,7 @@
 
         <article class="explorer-row">
           <a class="explorer-thumb" href="./projects/sz_trips/index.html">
-            <img src="./assets/images/track.png" alt="Shenzhen 3D Mobility Flows and Building Morphology" loading="lazy" />
+            <img src="./assets/images/home_cards/track_web.jpg" alt="Shenzhen 3D Mobility Flows and Building Morphology" width="1200" height="637" loading="lazy" decoding="async" />
           </a>
           <div class="explorer-text">
             <div class="essay-meta" data-en="WebGL Urban Morphology · Shenzhen" data-zh="三维城市形态与交通流 · 深圳">WebGL Urban Morphology · Shenzhen</div>
@@ -352,6 +369,6 @@
     </div>
   </footer>
 
-  <script src="./assets/js/pi_academic.js"></script>
+  <script src="./assets/js/pi_academic.js?v=20261210c"></script>
 </body>
 </html>
